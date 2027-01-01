@@ -13,14 +13,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Look for a finished backup of this month
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          month=$(TZ=Australia/Brisbane date +%Y-%m)
+          echo "month=$month" >> "$GITHUB_ENV"
+          files=$(gh release view "backup-$month" -R "$GITHUB_REPOSITORY" --json isDraft,assets \
+            --jq 'if .isDraft then 0 else (.assets | length) end' || echo 0)
+          if [ "$files" -ge 3 ]; then
+            echo "done=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::backup-$month already exists, so there is nothing to do"
+          fi
+      - if: steps.existing.outputs.done != 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
       - name: Pack the current plans and the full history
+        if: steps.existing.outputs.done != 'true'
         run: |
-          month=$(TZ=Australia/Brisbane date +%Y-%m)
-          echo "month=$month" >> "$GITHUB_ENV"
           mkdir "$RUNNER_TEMP/out"
           git archive --format=tar HEAD | zstd -q -19 -T0 -o "$RUNNER_TEMP/out/plans-$month.tar.zst"
           git bundle create -q "$RUNNER_TEMP/out/history-$month.bundle" main
@@ -28,6 +41,7 @@ jobs:
           zstd -q -t "$RUNNER_TEMP/out/plans-$month.tar.zst"
           cd "$RUNNER_TEMP/out" && sha256sum -- * > "SHA256SUMS-$month.txt" && ls -l
       - name: Publish it as a release
+        if: steps.existing.outputs.done != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
