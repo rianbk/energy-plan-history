@@ -171,11 +171,12 @@ def test_change_log(tmp_path, monkeypatch):
     monkeypatch.setattr(collect.zlib, "crc32", lambda _: NOW.toordinal() + 1)
     serve(monkeypatch, {"A@EME": ("1", 10), "B@EME": ("1", 20), "D@EME": ("1", 5)})
     collect.collect(tmp_path, ["r"], NOW)
-    assert not (tmp_path / "changes").exists()  # the first copy is not a change
+    first = {"date": "2027-01-01", "retailer": "r", "change": "first copy", "plans": 3}
+    assert changes(tmp_path) == [first]
     serve(monkeypatch, {"A@EME": ("2", 11), "C@EME": ("1", 30), "D@EME": ("2", 5)})
     collect.collect(tmp_path, ["r"], NOW)
     common = {"date": "2027-01-01", "retailer": "r"}
-    assert changes(tmp_path) == [
+    assert changes(tmp_path)[1:] == [
         common | {"plan": "A@EME", "change": "changed", "field": "price", "old": 10, "new": 11},
         common | {"plan": "B@EME", "change": "withdrawn", "name": None},
         common | {"plan": "C@EME", "change": "added", "name": None},
@@ -212,3 +213,19 @@ def test_plans_hidden_between_pages_are_found(monkeypatch):
     monkeypatch.setattr(collect, "PAGE_SIZES", (1000,))
     with pytest.raises(ValueError, match="2 of 3"):
         collect.plan_list("r")
+
+
+def test_late_retailer_or_download_is_not_logged_as_added(tmp_path, monkeypatch):
+    serve(monkeypatch, {"A@EME": ("1", 10)})
+    collect.collect(tmp_path, ["r"], NOW)
+    good = collect.fetch
+    down = lambda u, v: good(u, v) if "?" in u else {}
+    monkeypatch.setattr(collect, "fetch", down)
+    collect.collect(tmp_path, ["r", "late"], NOW)
+    serve(monkeypatch, {"A@EME": ("1", 10)})
+    collect.collect(tmp_path, ["r", "late"], NOW)
+    assert [(c["retailer"], c["change"]) for c in changes(tmp_path)] == [
+        ("r", "first copy"),
+        ("late", "first copy"),
+    ]
+    assert len(list((tmp_path / "plans/late").iterdir())) == 1

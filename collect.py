@@ -189,11 +189,28 @@ def log_entries(old: dict | None, new: dict | None) -> list[dict]:
     return [{"change": "date only", **f} for f in dated]
 
 
+def newly_listed(root: Path, retailer: str, plans: list[dict]) -> list[tuple[str, str, list[dict]]]:
+    """Log plans that were not in the retailer's last list.
+
+    With no earlier list we cannot tell what is new, so the whole retailer gets one line.
+    """
+    file = root / "lists" / f"{retailer}.json"
+    if not file.exists():
+        return [(retailer, "", [{"change": "first copy", "plans": len(plans)}])] if plans else []
+    before = {p["planId"] for p in parse(file.read_text(encoding="utf-8"))}
+    return [
+        (retailer, p["planId"], log_entries(None, p)) for p in plans if p["planId"] not in before
+    ]
+
+
 def write_log(root: Path, now: datetime, lines: list[tuple[str, str, list[dict]]]) -> None:
     """Add to this month's file, such as changes/2027-07.jsonl."""
     day = now.astimezone(BRISBANE).date().isoformat()
     text = "".join(
-        json.dumps({"date": day, "retailer": retailer, "plan": plan, **e}, ensure_ascii=False)
+        json.dumps(
+            {"date": day, "retailer": retailer, **({"plan": plan} if plan else {}), **e},
+            ensure_ascii=False,
+        )
         + "\n"
         for retailer, plan, entries in sorted(lines, key=lambda line: line[:2])
         for e in entries
@@ -265,7 +282,6 @@ def newer_versions(retailer: str, plan_id: str) -> list[str]:
 def collect(root: Path, names: list[str], now: datetime) -> dict:
     day = now.toordinal()
     failed: dict[str, str] = {}
-    first_run = not (root / "plans").exists()  # everything is new, so nothing to log
     log: list[tuple[str, str, list[dict]]] = []
     counts = dict.fromkeys(("listed", "added", "changed", "removed", "checked"), 0)
 
@@ -290,7 +306,8 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
         if old == render(data):
             return "same"
         dump(path, data)
-        log.append((retailer, plan_id, log_entries(parse(old) if old else None, data)))
+        if old is not None:
+            log.append((retailer, plan_id, log_entries(parse(old), data)))
         return "added" if old is None else "changed"
 
     jobs = []
@@ -303,6 +320,7 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
                 failed[retailer] = "list: empty, kept the saved plans"
                 continue
             counts["listed"] += len(plans)
+            log += newly_listed(root, retailer, plans)
             dump(root / "lists" / f"{retailer}.json", plans)
             files = {
                 file_for(root, retailer, p["planId"]): (p["planId"], p["lastUpdated"])
@@ -322,8 +340,7 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
                 counts[result] += 1
             if n % 2000 == 0:
                 print(f"{n} done", flush=True)
-    if not first_run:
-        write_log(root, now, log)
+    write_log(root, now, log)
     alerts = check_format(root)
     if jobs:
         alerts += newer_versions(*jobs[0][:2])

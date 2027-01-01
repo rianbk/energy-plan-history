@@ -24,7 +24,8 @@ field) or `date only` (republished with nothing else different). For example, da
 jq -c 'select(.field // "" | endswith("dailySupplyCharge"))' changes/2027-07.jsonl
 ```
 
-The first full copy is the starting point and is not logged. Git holds the full record, and each
+The first time a retailer is saved there is one `first copy` line, because we cannot tell which
+plans are new. Git holds the full record, and each
 [monthly release](../../releases) has a copy of all plans and of the complete history.
 
 ## How it works
