@@ -10,23 +10,30 @@ changes can be followed over time. The official service only shows current plans
 - `status.json`: when the last run happened, what changed and anything that could not be read.
 - `retailers.txt`: the retailers checked. New ones in the official register are added automatically.
 
-**The history is in git.** A changed plan is a new version of its file, and a withdrawn plan is a
-deleted file. To see one plan's changes:
+## Following changes
+
+There are two ways to see history.
+
+**The change log** in `changes/` lists what changed, with old and new values. Each line is `added`,
+`withdrawn`, `changed` (one line per field) or `date only` (republished with nothing else
+different). For example, daily charge changes:
+
+```bash
+jq -c 'select(.field // "" | endswith("dailySupplyCharge"))' changes/2027-01.jsonl
+```
+
+The first time a retailer is saved there is one `first copy` line, because we cannot tell which
+plans are new.
+
+**Git** keeps every saved version of each plan. A changed plan is a new version of its file, and a
+withdrawn plan is a deleted file, so its earlier versions can still be read. To see one plan's
+versions:
 
 ```bash
 git log -p -- plans/origin/<plan id>.json
 ```
 
-The change log is easier to search. Each line is `added`, `withdrawn`, `changed` (one line per
-field) or `date only` (republished with nothing else different). For example, daily charge changes:
-
-```bash
-jq -c 'select(.field // "" | endswith("dailySupplyCharge"))' changes/2027-07.jsonl
-```
-
-The first time a retailer is saved there is one `first copy` line, because we cannot tell which
-plans are new. Git holds the full record, and each
-[monthly release](../../releases) has a copy of all plans and of the complete history.
+Each [monthly release](../../releases) has a copy of all plans and of the complete git history.
 
 ## How it works
 
@@ -64,4 +71,5 @@ What could be read is still saved, and a bad reply never replaces a good copy.
 Plan data comes from the
 [Australian Energy Regulator's product reference data service](https://www.aer.gov.au/energy-product-reference-data)
 and belongs to its owners. This project is not affiliated with or endorsed by the AER or any
-retailer. The code is under the MIT licence, which does not cover the data in `plans/`.
+retailer. The code is under the MIT licence, which does not cover the data in
+`plans/`, `lists/` and `changes/`.
