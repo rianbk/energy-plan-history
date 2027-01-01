@@ -161,3 +161,41 @@ def test_new_retailer_in_the_register_is_added(tmp_path, monkeypatch):
     monkeypatch.setattr(collect, "fetch", lambda *_: {"data": [{"publicBaseUri": uri}]})
     assert collect.retailers(tmp_path) == ["agl", "newco"]
     assert (tmp_path / "retailers.txt").read_text() == "agl\nnewco\n"
+
+
+def changes(root):
+    return [json.loads(line) for line in (root / "changes/2027-01.jsonl").read_text().splitlines()]
+
+
+def test_change_log(tmp_path, monkeypatch):
+    monkeypatch.setattr(collect.zlib, "crc32", lambda _: NOW.toordinal() + 1)
+    serve(monkeypatch, {"A@EME": ("1", 10), "B@EME": ("1", 20), "D@EME": ("1", 5)})
+    collect.collect(tmp_path, ["r"], NOW)
+    assert not (tmp_path / "changes").exists()  # the first copy is not a change
+    serve(monkeypatch, {"A@EME": ("2", 11), "C@EME": ("1", 30), "D@EME": ("2", 5)})
+    collect.collect(tmp_path, ["r"], NOW)
+    common = {"date": "2027-01-01", "retailer": "r"}
+    assert changes(tmp_path) == [
+        common | {"plan": "A@EME", "change": "changed", "field": "price", "old": 10, "new": 11},
+        common | {"plan": "B@EME", "change": "withdrawn", "name": None},
+        common | {"plan": "C@EME", "change": "added", "name": None},
+        common
+        | {"plan": "D@EME", "change": "date only", "field": "lastUpdated", "old": "1", "new": "2"},
+    ]
+
+
+def test_compare_nested_fields():
+    old = collect.parse('{"a": {"rates": [{"c": 1.1}, {"c": 2.5}]}, "post": ["1", "2"], "x": "y"}')
+    new = collect.parse('{"a": {"rates": [{"c": 1.10}, {"c": 2.6}]}, "post": ["2", "3"], "z": 0}')
+    assert collect.compare(old, new) == [
+        {"field": "a.rates[1].c", "old": "2.5", "new": "2.6"},
+        {"field": "post", "removed": ["1"], "added": ["3"]},
+        {"field": "x", "old": "y", "new": None},
+        {"field": "z", "old": None, "new": 0},
+    ]
+
+
+def test_log_uses_the_brisbane_date(tmp_path):
+    late = datetime(2027, 1, 31, 17, 23, tzinfo=UTC)
+    collect.write_log(tmp_path, late, [("r", "A", [{"change": "added"}])])
+    assert (tmp_path / "changes/2027-02.jsonl").exists()

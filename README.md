@@ -4,6 +4,7 @@ A daily copy of every energy plan published through Australia's Consumer Data Ri
 changes can be followed over time. The official service only shows current plans.
 
 - `plans/<retailer>/<plan id>.json`: each plan as published, electricity and gas, home and business.
+- `changes/<month>.jsonl`: one line for each change, with old and new values.
 - `lists/<retailer>.json`: the summary list each retailer publishes, in plan id order.
 - `fields.json`: every field seen and its type, so format changes show up.
 - `status.json`: when the last run happened, what changed and anything that could not be read.
@@ -15,6 +16,16 @@ deleted file. To see one plan's changes:
 ```bash
 git log -p -- plans/origin/<plan id>.json
 ```
+
+The change log is easier to search. Each line is `added`, `withdrawn`, `changed` (one line per
+field) or `date only` (republished with nothing else different). For example, daily charge changes:
+
+```bash
+jq -c 'select(.field // "" | endswith("dailySupplyCharge"))' changes/2027-07.jsonl
+```
+
+The first full copy is the starting point and is not logged. Git holds the full record, and each
+[monthly release](../../releases) has a copy of all plans and of the complete history.
 
 ## How it works
 

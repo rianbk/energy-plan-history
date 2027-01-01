@@ -15,7 +15,7 @@ import urllib.error
 import urllib.request
 import zlib
 from concurrent.futures import ThreadPoolExecutor
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 
@@ -24,6 +24,7 @@ REGISTER = "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/su
 LIST_VERSION, DETAIL_VERSION = 1, 3
 WORKERS = 5
 RECHECK_DAYS = 14
+BRISBANE = timezone(timedelta(hours=10))
 ROOT = Path(__file__).parent
 MARK = "\ue000"  # private character wrapped around decimals while in memory
 
@@ -130,6 +131,74 @@ def is_due(path: Path, plan_id: str, updated: str, day: int) -> bool:
     return json.loads(path.read_text(encoding="utf-8")).get("lastUpdated") != updated
 
 
+def plain(value: object) -> object:
+    """A single value without the decimal marks."""
+    return value.strip(MARK) if isinstance(value, str) else value
+
+
+def same(old: object, new: object) -> bool:
+    """Equal, treating a number written two ways (1.1 and 1.10) as unchanged."""
+    if all(isinstance(v, str) and v.startswith(MARK) for v in (old, new)):
+        return float(plain(old)) == float(plain(new))
+    return type(old) is type(new) and old == new
+
+
+def compare(old: object, new: object, path: str = "") -> list[dict]:
+    """What changed between two versions of a plan, one entry per field."""
+    if isinstance(old, dict) and isinstance(new, dict):
+        names = [*old, *(k for k in new if k not in old)]
+        pairs = [(f"{path}.{k}".lstrip("."), old.get(k), new.get(k)) for k in names]
+    elif isinstance(old, list) and isinstance(new, list):
+        if not any(isinstance(v, dict | list) for v in old + new):  # such as postcodes
+            gone = [plain(v) for v in old if v not in new]
+            extra = [plain(v) for v in new if v not in old]
+            return [{"field": path, "removed": gone, "added": extra}] if gone or extra else []
+        size = max(len(old), len(new))
+        pad = [(v + [None] * size)[:size] for v in (old, new)]
+        pairs = [(f"{path}[{n}]", *pair) for n, pair in enumerate(zip(*pad, strict=True))]
+    elif same(old, new):
+        return []
+    else:
+        return [{"field": path, "old": strip(old), "new": strip(new)}]
+    return [entry for name, a, b in pairs for entry in compare(a, b, name)]
+
+
+def strip(data: object) -> object:
+    """Remove decimal marks throughout, for the change log."""
+    if isinstance(data, dict):
+        return {k: strip(v) for k, v in data.items()}
+    return [strip(v) for v in data] if isinstance(data, list) else plain(data)
+
+
+def log_entries(old: dict | None, new: dict | None) -> list[dict]:
+    """Change log lines for one plan. None means it was not published."""
+    if old is None or new is None:
+        about = new or old or {}
+        return [{"change": "added" if new else "withdrawn", "name": about.get("displayName")}]
+    fields = compare(old, new)
+    dated = [f for f in fields if f["field"] == "lastUpdated"]
+    real = [f for f in fields if f["field"] != "lastUpdated"]
+    if real:
+        return [{"change": "changed", **f} for f in real]
+    return [{"change": "date only", **f} for f in dated]
+
+
+def write_log(root: Path, now: datetime, lines: list[tuple[str, str, list[dict]]]) -> None:
+    """Add to this month's file, such as changes/2027-07.jsonl."""
+    day = now.astimezone(BRISBANE).date().isoformat()
+    text = "".join(
+        json.dumps({"date": day, "retailer": retailer, "plan": plan, **e}, ensure_ascii=False)
+        + "\n"
+        for retailer, plan, entries in sorted(lines, key=lambda line: line[:2])
+        for e in entries
+    )
+    if text:
+        file = root / "changes" / f"{day[:7]}.jsonl"
+        file.parent.mkdir(parents=True, exist_ok=True)
+        with file.open("a", encoding="utf-8") as out:
+            out.write(text)
+
+
 def describe(data: object, path: str, found: dict[str, set[str]]) -> None:
     """Note every field and the type of value it holds."""
     if isinstance(data, dict):
@@ -190,6 +259,8 @@ def newer_versions(retailer: str, plan_id: str) -> list[str]:
 def collect(root: Path, names: list[str], now: datetime) -> dict:
     day = now.toordinal()
     failed: dict[str, str] = {}
+    first_run = not (root / "plans").exists()  # everything is new, so nothing to log
+    log: list[tuple[str, str, list[dict]]] = []
     counts = dict.fromkeys(("listed", "added", "changed", "removed", "checked"), 0)
 
     def read(retailer: str) -> tuple[str, list[dict] | None]:
@@ -213,6 +284,7 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
         if old == render(data):
             return "same"
         dump(path, data)
+        log.append((retailer, plan_id, log_entries(parse(old) if old else None, data)))
         return "added" if old is None else "changed"
 
     jobs = []
@@ -231,6 +303,8 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
                 for p in plans
             }
             for path in have - files.keys():
+                old = parse(path.read_text(encoding="utf-8"))
+                log.append((retailer, old["planId"], log_entries(old, None)))
                 path.unlink()
                 counts["removed"] += 1
             jobs += [(retailer, p, f) for f, (p, u) in files.items() if is_due(f, p, u, day)]
@@ -242,6 +316,8 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
                 counts[result] += 1
             if n % 2000 == 0:
                 print(f"{n} done", flush=True)
+    if not first_run:
+        write_log(root, now, log)
     alerts = check_format(root)
     if jobs:
         alerts += newer_versions(*jobs[0][:2])
