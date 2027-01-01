@@ -1,0 +1,296 @@
+{
+ "type": "MARKET",
+ "brand": "origin",
+ "planId": "ORI1222106MRE1@EME",
+ "fuelType": "ELECTRICITY",
+ "brandName": "Origin Energy",
+ "geography": {
+  "distributors": [
+   "Evoenergy"
+  ],
+  "includedPostcodes": [
+   "2600",
+   "2601",
+   "2602",
+   "2603",
+   "2604",
+   "2605",
+   "2606",
+   "2607",
+   "2609",
+   "2611",
+   "2612",
+   "2614",
+   "2615",
+   "2617",
+   "2618",
+   "2620",
+   "2900",
+   "2902",
+   "2903",
+   "2904",
+   "2905",
+   "2906",
+   "2911",
+   "2912",
+   "2913",
+   "2914"
+  ]
+ },
+ "displayName": "Origin Battery Earner",
+ "lastUpdated": "2026-12-02T23:13:01.317Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-12-03T00:00:00.000Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "RECONNECTION",
+    "amount": "117.54",
+    "description": "A $117.54 (GST Incl) fee may apply when your property is reconnected (including when you move). Fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "DISCONNECTION",
+    "amount": "52.20",
+    "description": "A $52.20 (GST Incl) fee may apply when your property is disconnected (including when you move). Fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "LATE_PAYMENT",
+    "amount": "15.00",
+    "description": "A fee of $15.00 (GST exempt) may apply if your bill is not paid by the due date."
+   },
+   {
+    "term": "FIXED",
+    "type": "PAPER_BILL",
+    "amount": "2.15",
+    "description": "$2.15 (incl GST) may apply for each paper bill."
+   },
+   {
+    "term": "FIXED",
+    "type": "DISCONNECT_NON_PAY",
+    "amount": "230.41",
+    "description": "A fee of up to $230.41 (GST Incl) may apply when your property is disconnected for non-payment. Fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "PAYMENT_PROCESSING",
+    "amount": "2.70",
+    "description": "If you pay at an Australia Post outlet, a payment processing fee of the higher of $2.70 or 0.49% (incl GST) may apply."
+   }
+  ],
+  "terms": "Your Solar system must be net metered, not exceed 50 kW of inverter capacity or must be limited to 50 kW of export and you must not be receiving a feed-in tariff under any government scheme.",
+  "isFixed": false,
+  "timeZone": "LOCAL",
+  "variation": "We may vary the Charges or feed-in tariff (including their amount, nature and structure) by notice to you. The notice will be at least 5 business days prior to the effective date of the variation.",
+  "meterTypes": [
+   "Type 4",
+   "Type 4a"
+  ],
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "description": "Your solar PV system must be net metered and must not be receiving a premium feed-in tariff.",
+    "information": "Net metered Solar PV system"
+   },
+   {
+    "type": "OTHER",
+    "description": "Your solar PV system must not exceed 50kW of inverter capacity or must be limited to 50kW of export.",
+    "information": "Solar PV system"
+   },
+   {
+    "type": "OTHER",
+    "description": "Offer available to residential customers with eligible network tariff. Call us on 13 24 61 to determine eligibility and available tariff options.",
+    "information": "Tariff"
+   }
+  ],
+  "pricingModel": "TIME_OF_USE_CONT_LOAD",
+  "tariffPeriod": [
+   {
+    "endDate": "06-30",
+    "startDate": "07-01",
+    "displayName": "All Usage",
+    "rateBlockUType": "timeOfUseRates",
+    "timeOfUseRates": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.436",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "20:59",
+        "startTime": "17:00"
+       }
+      ],
+      "description": "5pm - 9 pm ALLDAYS",
+      "displayName": "Peak"
+     },
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.227",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "16:59",
+        "startTime": "21:00"
+       }
+      ],
+      "description": "9 pm - 5 pm ALLDAYS",
+      "displayName": "Off peak"
+     }
+    ],
+    "dailySupplyCharge": "1.018",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P3M",
+   "P1M"
+  ],
+  "paymentOption": [
+   "BPAY",
+   "CREDIT_CARD",
+   "DIRECT_DEBIT",
+   "PAPER_BILL",
+   "OTHER"
+  ],
+  "controlledLoad": [
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.2531",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1Y",
+     "description": "Controlled load 1",
+     "displayName": "Controlled load 1",
+     "dailySupplyCharge": "0.00"
+    },
+    "displayName": "Controlled load 1",
+    "rateBlockUType": "singleRate"
+   },
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.2531",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1Y",
+     "description": "Controlled load 2",
+     "displayName": "Controlled load 2",
+     "dailySupplyCharge": "0.00"
+    },
+    "displayName": "Controlled load 2",
+    "rateBlockUType": "singleRate"
+   }
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "Origin offers 15 cents per kWh during Peak hours between 5pm to 9 pm all days. All amounts are GST-inclusive (if any)",
+    "displayName": "Solar FIT",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.15",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "displayName": "PEAK",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "20:59",
+        "startTime": "17:00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "For the remaining Off-Peak hours between 9pm to 5pm, Origin Offers 5 cents per kWh. All amounts are GST-inclusive (if any)",
+    "displayName": "Solar FIT",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.05",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "displayName": "OFF PEAK",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "16:59",
+        "startTime": "21:00"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "onExpiryDescription": "The agreement continues until you or we end it.",
+  "additionalFeeInformation": "You may be required to pay any amounts that a Distributor or Meter Service Provider charges us for services provided at your Supply Address, including any metering-related goods or services, and which are not already incorporated into the Supply Charges or Energy Usage Charges. You can find out more at  www.originenergy.com.au/2402/Additional-charges."
+ }
+}

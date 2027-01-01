@@ -1,13 +1,12 @@
 {
- "checked_at": "2027-01-01T08:44:50+00:00",
+ "checked_at": "2027-01-01T09:14:27+00:00",
  "retailers": 94,
- "listed": 18149,
- "first_copy": 18149,
+ "listed": 22101,
+ "first_copy": 3952,
  "added": 0,
  "changed": 0,
  "removed": 0,
- "checked": 18149,
- "failed": {
-  "origin": "list: read 3950 of 3952 plans"
- }
+ "checked": 5313,
+ "format_alerts": [],
+ "failed": {}
 }

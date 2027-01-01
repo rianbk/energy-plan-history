@@ -1,0 +1,833 @@
+{
+ "lists": [
+  "list"
+ ],
+ "lists[]": [
+  "object"
+ ],
+ "lists[].brand": [
+  "text"
+ ],
+ "lists[].brandName": [
+  "text"
+ ],
+ "lists[].customerType": [
+  "text"
+ ],
+ "lists[].displayName": [
+  "text"
+ ],
+ "lists[].effectiveFrom": [
+  "text"
+ ],
+ "lists[].effectiveTo": [
+  "text"
+ ],
+ "lists[].fuelType": [
+  "text"
+ ],
+ "lists[].geography": [
+  "object"
+ ],
+ "lists[].geography.distributors": [
+  "list"
+ ],
+ "lists[].geography.distributors[]": [
+  "text"
+ ],
+ "lists[].geography.includedPostcodes": [
+  "list"
+ ],
+ "lists[].geography.includedPostcodes[]": [
+  "text"
+ ],
+ "lists[].lastUpdated": [
+  "text"
+ ],
+ "lists[].planId": [
+  "text"
+ ],
+ "lists[].type": [
+  "text"
+ ],
+ "plans": [
+  "object"
+ ],
+ "plans.brand": [
+  "text"
+ ],
+ "plans.brandName": [
+  "text"
+ ],
+ "plans.customerType": [
+  "text"
+ ],
+ "plans.displayName": [
+  "text"
+ ],
+ "plans.effectiveFrom": [
+  "text"
+ ],
+ "plans.effectiveTo": [
+  "text"
+ ],
+ "plans.electricityContract": [
+  "object"
+ ],
+ "plans.electricityContract.additionalFeeInformation": [
+  "text"
+ ],
+ "plans.electricityContract.benefitPeriod": [
+  "text"
+ ],
+ "plans.electricityContract.billFrequency": [
+  "list"
+ ],
+ "plans.electricityContract.billFrequency[]": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad": [
+  "list"
+ ],
+ "plans.electricityContract.controlledLoad[]": [
+  "object"
+ ],
+ "plans.electricityContract.controlledLoad[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].endDate": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].rateBlockUType": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate": [
+  "object"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.dailySupplyCharge": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.description": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.displayName": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.period": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.rates": [
+  "list"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.rates[]": [
+  "object"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.rates[].measureUnit": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.rates[].unitPrice": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].singleRate.rates[].volume": [
+  "number"
+ ],
+ "plans.electricityContract.controlledLoad[].startDate": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates": [
+  "list"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[]": [
+  "object"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].dailySupplyCharge": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].description": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].period": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].rates": [
+  "list"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].rates[]": [
+  "object"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].rates[].measureUnit": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].rates[].unitPrice": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse": [
+  "list"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse[]": [
+  "object"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse[].additionalInfo": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse[].additionalInfoUri": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse[].days": [
+  "list"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse[].days[]": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse[].endTime": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].timeOfUse[].startTime": [
+  "text"
+ ],
+ "plans.electricityContract.controlledLoad[].timeOfUseRates[].type": [
+  "text"
+ ],
+ "plans.electricityContract.coolingOffDays": [
+  "number"
+ ],
+ "plans.electricityContract.discounts": [
+  "list"
+ ],
+ "plans.electricityContract.discounts[]": [
+  "object"
+ ],
+ "plans.electricityContract.discounts[].category": [
+  "text"
+ ],
+ "plans.electricityContract.discounts[].description": [
+  "text"
+ ],
+ "plans.electricityContract.discounts[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.discounts[].fixedAmount": [
+  "object"
+ ],
+ "plans.electricityContract.discounts[].fixedAmount.amount": [
+  "text"
+ ],
+ "plans.electricityContract.discounts[].methodUType": [
+  "text"
+ ],
+ "plans.electricityContract.discounts[].percentOfBill": [
+  "object"
+ ],
+ "plans.electricityContract.discounts[].percentOfBill.rate": [
+  "text"
+ ],
+ "plans.electricityContract.discounts[].percentOfUse": [
+  "object"
+ ],
+ "plans.electricityContract.discounts[].percentOfUse.rate": [
+  "text"
+ ],
+ "plans.electricityContract.discounts[].type": [
+  "text"
+ ],
+ "plans.electricityContract.eligibility": [
+  "list"
+ ],
+ "plans.electricityContract.eligibility[]": [
+  "object"
+ ],
+ "plans.electricityContract.eligibility[].description": [
+  "text"
+ ],
+ "plans.electricityContract.eligibility[].information": [
+  "text"
+ ],
+ "plans.electricityContract.eligibility[].type": [
+  "text"
+ ],
+ "plans.electricityContract.fees": [
+  "list"
+ ],
+ "plans.electricityContract.fees[]": [
+  "object"
+ ],
+ "plans.electricityContract.fees[].amount": [
+  "text"
+ ],
+ "plans.electricityContract.fees[].description": [
+  "text"
+ ],
+ "plans.electricityContract.fees[].rate": [
+  "text"
+ ],
+ "plans.electricityContract.fees[].term": [
+  "text"
+ ],
+ "plans.electricityContract.fees[].type": [
+  "text"
+ ],
+ "plans.electricityContract.greenPowerCharges": [
+  "list"
+ ],
+ "plans.electricityContract.greenPowerCharges[]": [
+  "object"
+ ],
+ "plans.electricityContract.greenPowerCharges[].description": [
+  "text"
+ ],
+ "plans.electricityContract.greenPowerCharges[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.greenPowerCharges[].scheme": [
+  "text"
+ ],
+ "plans.electricityContract.greenPowerCharges[].tiers": [
+  "list"
+ ],
+ "plans.electricityContract.greenPowerCharges[].tiers[]": [
+  "object"
+ ],
+ "plans.electricityContract.greenPowerCharges[].tiers[].amount": [
+  "text"
+ ],
+ "plans.electricityContract.greenPowerCharges[].tiers[].percentGreen": [
+  "text"
+ ],
+ "plans.electricityContract.greenPowerCharges[].tiers[].rate": [
+  "text"
+ ],
+ "plans.electricityContract.greenPowerCharges[].type": [
+  "text"
+ ],
+ "plans.electricityContract.incentives": [
+  "list"
+ ],
+ "plans.electricityContract.incentives[]": [
+  "object"
+ ],
+ "plans.electricityContract.incentives[].category": [
+  "text"
+ ],
+ "plans.electricityContract.incentives[].description": [
+  "text"
+ ],
+ "plans.electricityContract.incentives[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.incentives[].eligibility": [
+  "text"
+ ],
+ "plans.electricityContract.intrinsicGreenPower": [
+  "object"
+ ],
+ "plans.electricityContract.intrinsicGreenPower.greenPercentage": [
+  "text"
+ ],
+ "plans.electricityContract.isFixed": [
+  "true/false"
+ ],
+ "plans.electricityContract.meterTypes": [
+  "list"
+ ],
+ "plans.electricityContract.meterTypes[]": [
+  "text"
+ ],
+ "plans.electricityContract.onExpiryDescription": [
+  "text"
+ ],
+ "plans.electricityContract.paymentOption": [
+  "list"
+ ],
+ "plans.electricityContract.paymentOption[]": [
+  "text"
+ ],
+ "plans.electricityContract.pricingModel": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff": [
+  "list"
+ ],
+ "plans.electricityContract.solarFeedInTariff[]": [
+  "object"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].description": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].endDate": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].payerType": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].scheme": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].singleTariff": [
+  "object"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].singleTariff.period": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].singleTariff.rates": [
+  "list"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].singleTariff.rates[]": [
+  "object"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].singleTariff.rates[].measureUnit": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].singleTariff.rates[].unitPrice": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].singleTariff.rates[].volume": [
+  "number"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].startDate": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].tariffUType": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs": [
+  "list"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[]": [
+  "object"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].period": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].rates": [
+  "list"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].rates[]": [
+  "object"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].rates[].measureUnit": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].rates[].unitPrice": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].rates[].volume": [
+  "number"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].timeVariations": [
+  "list"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].timeVariations[]": [
+  "object"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].timeVariations[].days": [
+  "list"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].timeVariations[].days[]": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].timeVariations[].endTime": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].timeVariations[].startTime": [
+  "text"
+ ],
+ "plans.electricityContract.solarFeedInTariff[].timeVaryingTariffs[].type": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[]": [
+  "object"
+ ],
+ "plans.electricityContract.tariffPeriod[].dailySupplyCharge": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].dailySupplyChargeType": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[]": [
+  "object"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].amount": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].chargePeriod": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].days": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].days[]": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].description": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].endTime": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].maxDemand": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].measureUnit": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].measurementPeriod": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].minDemand": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].demandCharges[].startTime": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].endDate": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].rateBlockUType": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate": [
+  "object"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate.description": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate.displayName": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate.period": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate.rates": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate.rates[]": [
+  "object"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate.rates[].unitPrice": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].singleRate.rates[].volume": [
+  "number"
+ ],
+ "plans.electricityContract.tariffPeriod[].startDate": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[]": [
+  "object"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].description": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].displayName": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].period": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].rates": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].rates[]": [
+  "object"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].rates[].measureUnit": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].rates[].unitPrice": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].rates[].volume": [
+  "number"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].timeOfUse": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].timeOfUse[]": [
+  "object"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].timeOfUse[].days": [
+  "list"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].timeOfUse[].days[]": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].timeOfUse[].endTime": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].timeOfUse[].startTime": [
+  "text"
+ ],
+ "plans.electricityContract.tariffPeriod[].timeOfUseRates[].type": [
+  "text"
+ ],
+ "plans.electricityContract.termType": [
+  "text"
+ ],
+ "plans.electricityContract.terms": [
+  "text"
+ ],
+ "plans.electricityContract.timeZone": [
+  "text"
+ ],
+ "plans.electricityContract.variation": [
+  "text"
+ ],
+ "plans.fuelType": [
+  "text"
+ ],
+ "plans.gasContract": [
+  "object"
+ ],
+ "plans.gasContract.additionalFeeInformation": [
+  "text"
+ ],
+ "plans.gasContract.benefitPeriod": [
+  "text"
+ ],
+ "plans.gasContract.billFrequency": [
+  "list"
+ ],
+ "plans.gasContract.billFrequency[]": [
+  "text"
+ ],
+ "plans.gasContract.coolingOffDays": [
+  "number"
+ ],
+ "plans.gasContract.discounts": [
+  "list"
+ ],
+ "plans.gasContract.discounts[]": [
+  "object"
+ ],
+ "plans.gasContract.discounts[].category": [
+  "text"
+ ],
+ "plans.gasContract.discounts[].description": [
+  "text"
+ ],
+ "plans.gasContract.discounts[].displayName": [
+  "text"
+ ],
+ "plans.gasContract.discounts[].fixedAmount": [
+  "object"
+ ],
+ "plans.gasContract.discounts[].fixedAmount.amount": [
+  "text"
+ ],
+ "plans.gasContract.discounts[].methodUType": [
+  "text"
+ ],
+ "plans.gasContract.discounts[].percentOfBill": [
+  "object"
+ ],
+ "plans.gasContract.discounts[].percentOfBill.rate": [
+  "text"
+ ],
+ "plans.gasContract.discounts[].percentOfUse": [
+  "object"
+ ],
+ "plans.gasContract.discounts[].percentOfUse.rate": [
+  "text"
+ ],
+ "plans.gasContract.discounts[].type": [
+  "text"
+ ],
+ "plans.gasContract.eligibility": [
+  "list"
+ ],
+ "plans.gasContract.eligibility[]": [
+  "object"
+ ],
+ "plans.gasContract.eligibility[].description": [
+  "text"
+ ],
+ "plans.gasContract.eligibility[].information": [
+  "text"
+ ],
+ "plans.gasContract.eligibility[].type": [
+  "text"
+ ],
+ "plans.gasContract.fees": [
+  "list"
+ ],
+ "plans.gasContract.fees[]": [
+  "object"
+ ],
+ "plans.gasContract.fees[].amount": [
+  "text"
+ ],
+ "plans.gasContract.fees[].description": [
+  "text"
+ ],
+ "plans.gasContract.fees[].rate": [
+  "text"
+ ],
+ "plans.gasContract.fees[].term": [
+  "text"
+ ],
+ "plans.gasContract.fees[].type": [
+  "text"
+ ],
+ "plans.gasContract.incentives": [
+  "list"
+ ],
+ "plans.gasContract.incentives[]": [
+  "object"
+ ],
+ "plans.gasContract.incentives[].category": [
+  "text"
+ ],
+ "plans.gasContract.incentives[].description": [
+  "text"
+ ],
+ "plans.gasContract.incentives[].displayName": [
+  "text"
+ ],
+ "plans.gasContract.incentives[].eligibility": [
+  "text"
+ ],
+ "plans.gasContract.isFixed": [
+  "true/false"
+ ],
+ "plans.gasContract.onExpiryDescription": [
+  "text"
+ ],
+ "plans.gasContract.paymentOption": [
+  "list"
+ ],
+ "plans.gasContract.paymentOption[]": [
+  "text"
+ ],
+ "plans.gasContract.pricingModel": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod": [
+  "list"
+ ],
+ "plans.gasContract.tariffPeriod[]": [
+  "object"
+ ],
+ "plans.gasContract.tariffPeriod[].dailySupplyCharge": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].dailySupplyChargeType": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].displayName": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].endDate": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].rateBlockUType": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate": [
+  "object"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate.description": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate.displayName": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate.period": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate.rates": [
+  "list"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate.rates[]": [
+  "object"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate.rates[].unitPrice": [
+  "text"
+ ],
+ "plans.gasContract.tariffPeriod[].singleRate.rates[].volume": [
+  "number"
+ ],
+ "plans.gasContract.tariffPeriod[].startDate": [
+  "text"
+ ],
+ "plans.gasContract.termType": [
+  "text"
+ ],
+ "plans.gasContract.terms": [
+  "text"
+ ],
+ "plans.gasContract.timeZone": [
+  "text"
+ ],
+ "plans.gasContract.variation": [
+  "text"
+ ],
+ "plans.geography": [
+  "object"
+ ],
+ "plans.geography.distributors": [
+  "list"
+ ],
+ "plans.geography.distributors[]": [
+  "text"
+ ],
+ "plans.geography.includedPostcodes": [
+  "list"
+ ],
+ "plans.geography.includedPostcodes[]": [
+  "text"
+ ],
+ "plans.lastUpdated": [
+  "text"
+ ],
+ "plans.meteringCharges": [
+  "list"
+ ],
+ "plans.meteringCharges[]": [
+  "object"
+ ],
+ "plans.meteringCharges[].description": [
+  "text"
+ ],
+ "plans.meteringCharges[].displayName": [
+  "text"
+ ],
+ "plans.meteringCharges[].maximumValue": [
+  "text"
+ ],
+ "plans.meteringCharges[].minimumValue": [
+  "text"
+ ],
+ "plans.meteringCharges[].period": [
+  "text"
+ ],
+ "plans.planId": [
+  "text"
+ ],
+ "plans.type": [
+  "text"
+ ]
+}

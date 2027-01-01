@@ -1,0 +1,209 @@
+{
+ "type": "MARKET",
+ "brand": "origin",
+ "planId": "ORI1221953MRE1@EME",
+ "fuelType": "ELECTRICITY",
+ "brandName": "Origin Energy",
+ "geography": {
+  "distributors": [
+   "Evoenergy"
+  ],
+  "includedPostcodes": [
+   "2600",
+   "2601",
+   "2602",
+   "2603",
+   "2604",
+   "2605",
+   "2606",
+   "2607",
+   "2609",
+   "2611",
+   "2612",
+   "2614",
+   "2615",
+   "2617",
+   "2618",
+   "2620",
+   "2900",
+   "2902",
+   "2903",
+   "2904",
+   "2905",
+   "2906",
+   "2911",
+   "2912",
+   "2913",
+   "2914"
+  ]
+ },
+ "displayName": "Origin Weekend Shift",
+ "lastUpdated": "2026-11-30T23:41:19.047Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-12-01T00:00:00.000Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "RECONNECTION",
+    "amount": "117.54",
+    "description": "A $117.54 (GST Incl) fee may apply when your property is reconnected (including when you move). Fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "DISCONNECTION",
+    "amount": "52.20",
+    "description": "A $52.20 (GST Incl) fee may apply when your property is disconnected (including when you move). Fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "DISCONNECT_NON_PAY",
+    "amount": "230.41",
+    "description": "A fee of up to $230.41 (GST Incl) may apply when your property is disconnected for non-payment. Fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "LATE_PAYMENT",
+    "amount": "15.00",
+    "description": "A fee of $15.00 (GST exempt) may apply if your bill is not paid by the due date."
+   },
+   {
+    "term": "FIXED",
+    "type": "PAYMENT_PROCESSING",
+    "amount": "2.70",
+    "description": "If you pay at an Australia Post outlet, a payment processing fee of the higher of $2.70 or 0.49% (incl GST) may apply."
+   },
+   {
+    "term": "FIXED",
+    "type": "PAPER_BILL",
+    "amount": "2.15",
+    "description": "$2.15 (incl GST) may apply for each paper bill."
+   }
+  ],
+  "terms": "You get off peak rates all weekend. This offer is best suited if you can use most of your electricity on weekends or can shift usage to weekends. If you cannot, your electricity costs could be higher. All other times are charged at peak rates. Offer available in all areas. Residential customers only. Visit originenergy.com.au/2889/Terms-and-conditions for more.",
+  "isFixed": false,
+  "timeZone": "LOCAL",
+  "variation": "We may vary the Charges or feed-in tariff (including their amount, nature and structure) by notice to you. The notice will be at least 5 business days prior to the effective date of the variation.",
+  "meterTypes": [
+   "Type 4",
+   "Type 4a"
+  ],
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "description": "A smart/digital meter is required to access this Energy Plan. Origin can help arrange a meter upgrade if you don't have one already.",
+    "information": "Smart or Digital Meter"
+   }
+  ],
+  "pricingModel": "TIME_OF_USE_CONT_LOAD",
+  "tariffPeriod": [
+   {
+    "endDate": "06-30",
+    "startDate": "07-01",
+    "displayName": "All Usage",
+    "rateBlockUType": "timeOfUseRates",
+    "timeOfUseRates": [
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.1452938",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "timeOfUse": [
+       {
+        "days": [
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "23:59",
+        "startTime": "00:00"
+       }
+      ],
+      "description": "All day Weekends",
+      "displayName": "Off peak"
+     },
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.291",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI"
+        ],
+        "endTime": "23:59",
+        "startTime": "00:00"
+       }
+      ],
+      "description": "All day Monday to Friday",
+      "displayName": "Peak"
+     }
+    ],
+    "dailySupplyCharge": "0.961",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P3M",
+   "P1M"
+  ],
+  "paymentOption": [
+   "BPAY",
+   "CREDIT_CARD",
+   "DIRECT_DEBIT",
+   "PAPER_BILL",
+   "OTHER"
+  ],
+  "controlledLoad": [
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.19001",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1Y",
+     "description": "Controlled load 2",
+     "displayName": "Controlled load 2",
+     "dailySupplyCharge": "0.00"
+    },
+    "displayName": "Controlled load 2",
+    "rateBlockUType": "singleRate"
+   }
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "Origin offers 5 cents per kWh exported, subject to eligibility. All amounts are GST-inclusive (if any).",
+    "displayName": "Solar FIT",
+    "tariffUType": "singleTariff",
+    "singleTariff": {
+     "rates": [
+      {
+       "unitPrice": "0.05",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1Y"
+    }
+   }
+  ],
+  "onExpiryDescription": "The agreement continues until you or we end it.",
+  "additionalFeeInformation": "You may be required to pay any amounts that a Distributor or Meter Service Provider charges us for services provided at your Supply Address, including any metering-related goods or services, and which are not already incorporated into the Supply Charges or Energy Usage Charges. You can find out more at www.originenergy.com.au/2402/Additional-charges"
+ }
+}

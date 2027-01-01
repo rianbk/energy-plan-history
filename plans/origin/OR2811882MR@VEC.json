@@ -1,0 +1,205 @@
+{
+ "type": "MARKET",
+ "brand": "origin",
+ "planId": "OR2811882MR@VEC",
+ "fuelType": "ELECTRICITY",
+ "brandName": "Origin Energy",
+ "geography": {
+  "distributors": [
+   "Citipower"
+  ],
+  "includedPostcodes": [
+   "3000",
+   "3002",
+   "3003",
+   "3004",
+   "3005",
+   "3006",
+   "3008",
+   "3010",
+   "3011",
+   "3031",
+   "3051",
+   "3052",
+   "3053",
+   "3054",
+   "3055",
+   "3056",
+   "3057",
+   "3065",
+   "3066",
+   "3067",
+   "3068",
+   "3070",
+   "3071",
+   "3078",
+   "3101",
+   "3102",
+   "3103",
+   "3104",
+   "3121",
+   "3122",
+   "3123",
+   "3124",
+   "3125",
+   "3126",
+   "3127",
+   "3129",
+   "3141",
+   "3142",
+   "3143",
+   "3144",
+   "3161",
+   "3181",
+   "3182",
+   "3183",
+   "3205",
+   "3206",
+   "3207"
+  ]
+ },
+ "displayName": "Origin Night Shift - Oct'26 (Time of Use with Dedicated Circuit)",
+ "lastUpdated": "2026-11-01T20:40:22Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-10-29T13:00:00Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "PAYMENT_PROCESSING",
+    "amount": "2.70",
+    "description": "If you pay at an Australia Post outlet, a payment processing fee of the higher of $2.70 or 0.49% (incl GST) may apply.\nYou may need to pay charges a Distributor or Meter Service Provider charges us for services provided at your Supply Address, including metering-related charges not covered by Supply or Usage Charges.More at www.originenergy.com.au/2402/Additional-charges"
+   },
+   {
+    "term": "FIXED",
+    "type": "OTHER",
+    "amount": "2.15",
+    "description": "$2.15 (incl GST) applies for each paper bill."
+   },
+   {
+    "term": "FIXED",
+    "type": "DISCONNECTION",
+    "amount": "51.95",
+    "description": "A $51.95 (GST Incl) fee may apply when your property is disconnected  (including when you move). This fee is passed through from your distributor and may vary. Please visit your distributor's website to find out the current fee."
+   },
+   {
+    "term": "FIXED",
+    "type": "RECONNECTION",
+    "amount": "51.19",
+    "description": "A $51.19 (GST Incl) fee may apply when your property is reconnected (including when you move). This fee is passed through from your distributor and may vary. Please visit your distributor's website to find out the current fee."
+   }
+  ],
+  "terms": "Off peak electricity rates apply from 12am to 6am every day, all other times are considered peak. This offer is best suited if you can shift your usage to the off-peak usage period, if you cannot, your electricity costs could be higher. Offer not available in all areas. Residential customers only. Visit originenergy.com.au/2889/Terms-and-conditions for more.",
+  "isFixed": false,
+  "termType": "1_YEAR",
+  "timeZone": "LOCAL",
+  "variation": "We may vary the Charges or feed-in tariff (including their amount, nature and structure) by notice to you. The notice will be at least 5 business days prior to the effective date of the variation.",
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "information": "A smart/digital meter is required to access this Energy Plan. Origin can help arrange a meter upgrade if you don't have one already."
+   }
+  ],
+  "pricingModel": "TIME_OF_USE_CONT_LOAD",
+  "tariffPeriod": [
+   {
+    "endDate": "12-31",
+    "startDate": "01-01",
+    "displayName": "Period",
+    "rateBlockUType": "timeOfUseRates",
+    "timeOfUseRates": [
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "unitPrice": "0.264"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "00:00",
+        "startTime": "06:00"
+       }
+      ],
+      "displayName": "Peak"
+     },
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "unitPrice": "0.0727272"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "06:00",
+        "startTime": "00:00"
+       }
+      ],
+      "displayName": "Off Peak"
+     }
+    ],
+    "dailySupplyCharge": "1.024",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P3M"
+  ],
+  "paymentOption": [
+   "PAPER_BILL"
+  ],
+  "controlledLoad": [
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.14322"
+      }
+     ],
+     "displayName": "Controlled Load"
+    },
+    "displayName": "",
+    "rateBlockUType": "singleRate"
+   }
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "CURRENT",
+    "payerType": "RETAILER",
+    "description": "Feed-In Tariff",
+    "displayName": "Current FIT policy",
+    "tariffUType": "singleTariff",
+    "singleTariff": {
+     "rates": [
+      {
+       "unitPrice": "0.01"
+      }
+     ]
+    }
+   }
+  ],
+  "onExpiryDescription": "We'll give you notice before your contract ends. At the end of the contract term, we will continue to sell you energy and the terms and conditions of the Standard Retail Contract will apply, unless you tell us otherwise."
+ }
+}

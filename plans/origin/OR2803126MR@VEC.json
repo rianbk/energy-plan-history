@@ -1,0 +1,381 @@
+{
+ "type": "MARKET",
+ "brand": "origin",
+ "planId": "OR2803126MR@VEC",
+ "fuelType": "ELECTRICITY",
+ "brandName": "Origin Energy",
+ "geography": {
+  "distributors": [
+   "Citipower"
+  ],
+  "includedPostcodes": [
+   "3000",
+   "3002",
+   "3003",
+   "3004",
+   "3005",
+   "3006",
+   "3008",
+   "3010",
+   "3011",
+   "3031",
+   "3051",
+   "3052",
+   "3053",
+   "3054",
+   "3055",
+   "3056",
+   "3057",
+   "3065",
+   "3066",
+   "3067",
+   "3068",
+   "3070",
+   "3071",
+   "3078",
+   "3101",
+   "3102",
+   "3103",
+   "3104",
+   "3121",
+   "3122",
+   "3123",
+   "3124",
+   "3125",
+   "3126",
+   "3127",
+   "3129",
+   "3141",
+   "3142",
+   "3143",
+   "3144",
+   "3161",
+   "3181",
+   "3182",
+   "3183",
+   "3205",
+   "3206",
+   "3207"
+  ]
+ },
+ "displayName": "Origin Battery Charge - Oct'26 (Time of Use + Dedicated Circuit)",
+ "lastUpdated": "2026-10-26T22:28:23Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-10-25T13:00:00Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "DISCONNECTION",
+    "amount": "52.00",
+    "description": "A $51.19 (GST Incl) fee may apply when your property is disconnected (including when you move). This fee is passed through from your distributor and may vary. Please visit your distributor's website to find out the current fee.\nYou may need to pay charges a Distributor or Meter Service Provider charges us for services provided at your Supply Address, including metering-related charges not covered by Supply or Usage Charges.More at www.originenergy.com.au/2402/Additional-charges"
+   },
+   {
+    "term": "FIXED",
+    "type": "RECONNECTION",
+    "amount": "52.00",
+    "description": "A $51.19 (GST Incl) fee may apply when your property is reconnected (including when you move). This fee is passed through from your distributor and may vary. Please visit your distributor's website to find out the current fee."
+   },
+   {
+    "term": "FIXED",
+    "type": "PAYMENT_PROCESSING",
+    "amount": "2.70",
+    "description": "If you pay at an Australia Post outlet, a payment processing fee of the higher of $2.70 or 0.49% (incl GST) may apply."
+   },
+   {
+    "term": "FIXED",
+    "type": "OTHER",
+    "amount": "2.15",
+    "description": "$2.15 (incl GST) applies for each paper bill."
+   }
+  ],
+  "terms": "Up to 28 kWh of free electricity usage each day between 11am-3pm. Usage over 28 kWh during that time will be charged at 10 PM to 6 AM rates. Other charges, such as daily supply and controlled load charges still apply during that time. This offer is best suited if you can shift your usage to the free usage period, if you cannot, your electricity costs could be higher. Offer not available in all areas.Residential customers only. Visit originenergy.com.au/2889/Terms-and-conditions for more.",
+  "isFixed": false,
+  "termType": "1_YEAR",
+  "timeZone": "LOCAL",
+  "variation": "We may vary the Charges or feed-in tariff (including their amount, nature and structure) by notice to you. The notice will be at least 5 business days prior to the effective date of the variation.",
+  "incentives": [
+   {
+    "category": "OTHER",
+    "description": "Solar feed-in tariffs",
+    "displayName": "Solar feed-in tariffs",
+    "eligibility": "Origin offers 11 cents per kWh until a daily export limit of 10 kWh is reached during Peak hours between 6pm to 9pm all days."
+   },
+   {
+    "category": "OTHER",
+    "description": "Solar feed-in tariffs",
+    "displayName": "Solar feed-in tariffs",
+    "eligibility": "The daily export limit is averaged across your billing period (calculated by multiplying the number of days in your billing period by your daily export limit of 10 kWh). All amounts are GST-inclusive (if any)"
+   },
+   {
+    "category": "OTHER",
+    "description": "Solar feed-in tariffs",
+    "displayName": "Solar feed-in tariffs",
+    "eligibility": "For any amount above the Peak hour daily export, and all export during Off-Peak hours between 9pm to 6pm, you will receive 1 cents per kWh. All amounts are GST-inclusive (if any)."
+   }
+  ],
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "information": "Offer available to residential customers with a smart/digital meter and not receiving a feed-in tariff under a government scheme. Origin can help arrange a meter upgrade if required."
+   }
+  ],
+  "pricingModel": "TIME_OF_USE_CONT_LOAD",
+  "tariffPeriod": [
+   {
+    "endDate": "12-31",
+    "startDate": "01-01",
+    "displayName": "Period",
+    "rateBlockUType": "timeOfUseRates",
+    "timeOfUseRates": [
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "unitPrice": "0.3394091"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "09:00",
+        "startTime": "06:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "22:00",
+        "startTime": "16:00"
+       }
+      ],
+      "displayName": "Peak"
+     },
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "volume": 28,
+        "unitPrice": "0.00"
+       },
+       {
+        "unitPrice": "0.2645455"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "15:00",
+        "startTime": "11:00"
+       }
+      ],
+      "displayName": "FREE PERIOD UP TO 28KWH"
+     },
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "unitPrice": "0.2241818"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "11:00",
+        "startTime": "09:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "16:00",
+        "startTime": "15:00"
+       }
+      ],
+      "displayName": "Shoulder"
+     },
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "unitPrice": "0.2645455"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "00:00",
+        "startTime": "22:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "06:00",
+        "startTime": "00:00"
+       }
+      ],
+      "displayName": "Overnight"
+     }
+    ],
+    "dailySupplyCharge": "1.1012727",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P3M"
+  ],
+  "paymentOption": [
+   "PAPER_BILL"
+  ],
+  "controlledLoad": [
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.1620401"
+      }
+     ],
+     "description": "All Dedicated Circuit",
+     "displayName": "Controlled Load"
+    },
+    "displayName": "Dedicated Circuit",
+    "rateBlockUType": "singleRate"
+   }
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "VARIABLE",
+    "payerType": "RETAILER",
+    "description": "Feed-In Tariff Scheme",
+    "displayName": "Variable FIT policy",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "volume": 10,
+        "unitPrice": "0.11"
+       },
+       {
+        "unitPrice": "0.01"
+       }
+      ],
+      "period": "P1D",
+      "displayName": "Export Rate 1",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "21:00",
+        "startTime": "18:00"
+       }
+      ]
+     },
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "unitPrice": "0.01"
+       }
+      ],
+      "period": "P1D",
+      "displayName": "Export Rate 2",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "00:00",
+        "startTime": "21:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "18:00",
+        "startTime": "00:00"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "onExpiryDescription": "We'll give you notice before your contract ends. At the end of the contract term, we will continue to sell you energy and the terms and conditions of the Standard Retail Contract will apply, unless you tell us otherwise."
+ }
+}
