@@ -1,0 +1,133 @@
+{
+ "type": "MARKET",
+ "brand": "sumo-gas",
+ "planId": "SUM810452MR@VEC",
+ "fuelType": "GAS",
+ "brandName": "Sumo",
+ "geography": {
+  "distributors": [
+   "AusNet Services (gas)"
+  ],
+  "includedPostcodes": [
+   "3249",
+   "3250",
+   "3266",
+   "3277",
+   "3280",
+   "3282",
+   "3300",
+   "3305",
+   "3340",
+   "3342",
+   "3350",
+   "3351",
+   "3352",
+   "3355",
+   "3356",
+   "3357",
+   "3358",
+   "3377",
+   "3380",
+   "3400",
+   "3401",
+   "3430",
+   "3437",
+   "3444",
+   "3450",
+   "3451",
+   "3460",
+   "3461",
+   "3462",
+   "3464",
+   "3465",
+   "3550",
+   "3551",
+   "3555",
+   "3556"
+  ]
+ },
+ "displayName": "Sumo Sunrise",
+ "gasContract": {
+  "terms": "Please refer to our website for full terms and conditions: https://www.sumo.com.au/help-and-support/terms-and-conditions/sumo-terms-and-conditions.",
+  "isFixed": false,
+  "variation": "Prices, fees and charges are subject to change. For increases, notice will be at least 5 business days prior, for decreases, the notice will be issued as soon as practicable and no later than your next invoice.",
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "information": "Available to new customers setting up a Sumo residential account who meet our credit requirements (a satisfactory credit check)."
+   }
+  ],
+  "pricingModel": "SINGLE_RATE",
+  "tariffPeriod": [
+   {
+    "endDate": "09-30",
+    "startDate": "06-01",
+    "singleRate": {
+     "rates": [
+      {
+       "volume": 100,
+       "unitPrice": "0.0245"
+      },
+      {
+       "volume": 200,
+       "unitPrice": "0.0226"
+      },
+      {
+       "volume": 1400,
+       "unitPrice": "0.022"
+      },
+      {
+       "unitPrice": "0.0218"
+      }
+     ],
+     "period": "P1D",
+     "displayName": "Rate"
+    },
+    "displayName": "Winter",
+    "rateBlockUType": "singleRate",
+    "dailySupplyCharge": "0.8495",
+    "dailySupplyChargeType": "SINGLE"
+   },
+   {
+    "endDate": "05-31",
+    "startDate": "10-01",
+    "singleRate": {
+     "rates": [
+      {
+       "volume": 100,
+       "unitPrice": "0.0237"
+      },
+      {
+       "volume": 200,
+       "unitPrice": "0.022"
+      },
+      {
+       "volume": 1400,
+       "unitPrice": "0.0216"
+      },
+      {
+       "unitPrice": "0.0218"
+      }
+     ],
+     "period": "P1D",
+     "displayName": "Rate"
+    },
+    "displayName": "Summer",
+    "rateBlockUType": "singleRate",
+    "dailySupplyCharge": "0.8495",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P2M"
+  ],
+  "paymentOption": [
+   "PAPER_BILL"
+  ],
+  "coolingOffDays": 10,
+  "onExpiryDescription": "Ongoing contract"
+ },
+ "lastUpdated": "2026-10-09T01:37:16Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-01-13T13:00:00Z"
+}

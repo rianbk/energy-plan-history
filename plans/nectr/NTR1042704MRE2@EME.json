@@ -1,0 +1,436 @@
+{
+ "type": "MARKET",
+ "brand": "nectr",
+ "planId": "NTR1042704MRE2@EME",
+ "fuelType": "ELECTRICITY",
+ "brandName": "Nectr",
+ "geography": {
+  "distributors": [
+   "Endeavour"
+  ],
+  "includedPostcodes": [
+   "2113",
+   "2114",
+   "2115",
+   "2116",
+   "2117",
+   "2118",
+   "2119",
+   "2120",
+   "2121",
+   "2122",
+   "2125",
+   "2126",
+   "2142",
+   "2145",
+   "2146",
+   "2147",
+   "2148",
+   "2150",
+   "2151",
+   "2152",
+   "2153",
+   "2154",
+   "2155",
+   "2156",
+   "2157",
+   "2158",
+   "2159",
+   "2160",
+   "2161",
+   "2162",
+   "2163",
+   "2164",
+   "2165",
+   "2166",
+   "2167",
+   "2168",
+   "2170",
+   "2171",
+   "2172",
+   "2173",
+   "2174",
+   "2175",
+   "2176",
+   "2177",
+   "2178",
+   "2179",
+   "2198",
+   "2200",
+   "2213",
+   "2214",
+   "2233",
+   "2250",
+   "2257",
+   "2283",
+   "2304",
+   "2323",
+   "2325",
+   "2328",
+   "2329",
+   "2330",
+   "2500",
+   "2502",
+   "2505",
+   "2506",
+   "2508",
+   "2515",
+   "2516",
+   "2517",
+   "2518",
+   "2519",
+   "2525",
+   "2526",
+   "2527",
+   "2528",
+   "2529",
+   "2530",
+   "2533",
+   "2534",
+   "2535",
+   "2536",
+   "2538",
+   "2539",
+   "2540",
+   "2541",
+   "2555",
+   "2556",
+   "2557",
+   "2558",
+   "2559",
+   "2560",
+   "2563",
+   "2564",
+   "2565",
+   "2566",
+   "2567",
+   "2568",
+   "2569",
+   "2570",
+   "2571",
+   "2572",
+   "2573",
+   "2574",
+   "2575",
+   "2576",
+   "2577",
+   "2578",
+   "2579",
+   "2580",
+   "2622",
+   "2745",
+   "2747",
+   "2748",
+   "2749",
+   "2750",
+   "2751",
+   "2752",
+   "2753",
+   "2754",
+   "2756",
+   "2757",
+   "2758",
+   "2759",
+   "2760",
+   "2761",
+   "2762",
+   "2763",
+   "2765",
+   "2766",
+   "2767",
+   "2768",
+   "2769",
+   "2770",
+   "2773",
+   "2774",
+   "2775",
+   "2776",
+   "2777",
+   "2778",
+   "2779",
+   "2780",
+   "2782",
+   "2783",
+   "2784",
+   "2785",
+   "2786",
+   "2787",
+   "2790",
+   "2795",
+   "2800",
+   "2845",
+   "2846",
+   "2847",
+   "2848",
+   "2849",
+   "2850"
+  ]
+ },
+ "displayName": "Battery Evening Export TOU + CL 2 - November 2026",
+ "lastUpdated": "2026-11-09T03:18:56.836Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-11-09T00:00:00.000Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "DISCONNECTION",
+    "amount": "149.11",
+    "description": "This fee may apply when disconnecting power to your property. Additional charges may be incurred for after hours requests, site-visits and non-payment cases. This is a network charge, which Nectr passes through. Actual fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "RECONNECTION",
+    "amount": "149.11",
+    "description": "This fee may apply when reconnecting power to your property. Additional charges may be incurred for after hours requests,  site-visits and non-payment cases. This is a network charge, which Nectr passes through. Actual fee may vary."
+   },
+   {
+    "term": "FIXED",
+    "type": "OTHER",
+    "amount": "66.61",
+    "description": "This fee may apply when the network is requested to visit site and undertake a special meter read. This fee may also apply to any move in or out that does not require reconnection or disconnections. This is a network charge, which Nectr passes through. Actual fee may vary."
+   }
+  ],
+  "terms": "This offer is available to customers with an applicable network tariff and meter type. If you are not sure which network tariff you have, please contact us or sign up online to check this offer is available to you. Your billing frequency will be monthly. For more details on the terms and conditions, visit nectr.com.au/terms-and-conditions/#contracts, contact Nectr on hello@nectr.com.au or call 1300 111 211.",
+  "isFixed": false,
+  "timeZone": "LOCAL",
+  "discounts": [
+   {
+    "type": "CONDITIONAL",
+    "category": "OTHER",
+    "description": "$150 Referral Reward added on your electricity account when you sign up using a referral link from an existing Nectr customer. Available to new customers only. T&Cs apply. Please refer to nectr.com.au/terms-and-conditions/nectr-refer-a-friend-program/",
+    "displayName": "Refer a Friend",
+    "fixedAmount": {
+     "amount": "150.00"
+    },
+    "methodUType": "fixedAmount"
+   }
+  ],
+  "variation": "We may vary your rates and charges once every 12 months by providing you notice of any changes at least 5 business days before they become effective.",
+  "meterTypes": [
+   "Type 4"
+  ],
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "description": "You must have a smart meter installed at your property. Properties with an MRAM, MRIM or Basic meter will not be eligible for this plan.",
+    "information": "Smart Meter"
+   },
+   {
+    "type": "OTHER",
+    "description": "This plan is best suited to properties with a battery. You must have an export register to access this plan.",
+    "information": "Export Register"
+   }
+  ],
+  "pricingModel": "TIME_OF_USE_CONT_LOAD",
+  "tariffPeriod": [
+   {
+    "endDate": "06-30",
+    "startDate": "07-01",
+    "displayName": "Time of Use Tariff Period",
+    "rateBlockUType": "timeOfUseRates",
+    "timeOfUseRates": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.3517165",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI"
+        ],
+        "endTime": "19:59",
+        "startTime": "16:00"
+       }
+      ],
+      "description": "4pm-8pm, Weekdays",
+      "displayName": "Peak"
+     },
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.280068",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI"
+        ],
+        "endTime": "15:59",
+        "startTime": "14:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI"
+        ],
+        "endTime": "09:59",
+        "startTime": "20:00"
+       },
+       {
+        "days": [
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "09:59",
+        "startTime": "14:00"
+       }
+      ],
+      "description": "2pm-4pm&8pm-10am, Weekdays and 2pm-10am, Weekends",
+      "displayName": "Off-peak"
+     },
+     {
+      "type": "SHOULDER",
+      "rates": [
+       {
+        "unitPrice": "0.2042943",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "13:59",
+        "startTime": "10:00"
+       }
+      ],
+      "description": "10am-2pm, All days",
+      "displayName": "Shoulder"
+     }
+    ],
+    "dailySupplyCharge": "0.942776",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P1M"
+  ],
+  "paymentOption": [
+   "DIRECT_DEBIT",
+   "CREDIT_CARD",
+   "BPAY"
+  ],
+  "controlledLoad": [
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.234244",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1D",
+     "description": "Hours of application are determined by your distributor, Endeavour. For more information, please contact your network distributor.",
+     "displayName": "Controlled Load 2",
+     "dailySupplyCharge": "0.086632"
+    },
+    "displayName": "Controlled Load 2",
+    "rateBlockUType": "singleRate"
+   }
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "Evening Feed-in Tariff (6pm-8pm)",
+    "displayName": "Nectr FiT",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.14",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "displayName": "Evening FiT",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "19:59",
+        "startTime": "18:00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "Daytime Feed-in Tariff (All other times)",
+    "displayName": "Off-Peak",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.03",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "displayName": "off-peak",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "17:59",
+        "startTime": "20:00"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "onExpiryDescription": "Your contract is ongoing",
+  "additionalFeeInformation": "Additional fees and charges may apply. Please see the Nectr fee schedules at nectr.com.au/plans-and-fees/endeavour/."
+ }
+}

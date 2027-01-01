@@ -1,0 +1,624 @@
+{
+ "type": "MARKET",
+ "brand": "gee-energy",
+ "planId": "GEE1230492MBE1@EME",
+ "fuelType": "ELECTRICITY",
+ "brandName": "GEE Energy ",
+ "geography": {
+  "distributors": [
+   "Essential Energy Far West",
+   "Essential Energy Standard",
+   "Essential Energy"
+  ],
+  "includedPostcodes": [
+   "2311",
+   "2312",
+   "2320",
+   "2321",
+   "2324",
+   "2329",
+   "2337",
+   "2338",
+   "2339",
+   "2340",
+   "2341",
+   "2342",
+   "2343",
+   "2344",
+   "2345",
+   "2346",
+   "2347",
+   "2350",
+   "2352",
+   "2353",
+   "2354",
+   "2355",
+   "2356",
+   "2357",
+   "2358",
+   "2359",
+   "2360",
+   "2361",
+   "2365",
+   "2369",
+   "2370",
+   "2371",
+   "2372",
+   "2379",
+   "2380",
+   "2381",
+   "2382",
+   "2386",
+   "2387",
+   "2388",
+   "2390",
+   "2395",
+   "2396",
+   "2397",
+   "2398",
+   "2399",
+   "2400",
+   "2401",
+   "2402",
+   "2403",
+   "2404",
+   "2405",
+   "2406",
+   "2408",
+   "2409",
+   "2410",
+   "2411",
+   "2415",
+   "2420",
+   "2421",
+   "2422",
+   "2423",
+   "2424",
+   "2425",
+   "2426",
+   "2427",
+   "2428",
+   "2429",
+   "2430",
+   "2431",
+   "2439",
+   "2440",
+   "2441",
+   "2443",
+   "2444",
+   "2445",
+   "2446",
+   "2447",
+   "2448",
+   "2449",
+   "2450",
+   "2452",
+   "2453",
+   "2454",
+   "2455",
+   "2456",
+   "2460",
+   "2462",
+   "2463",
+   "2464",
+   "2465",
+   "2466",
+   "2469",
+   "2470",
+   "2471",
+   "2472",
+   "2473",
+   "2474",
+   "2475",
+   "2476",
+   "2477",
+   "2478",
+   "2479",
+   "2480",
+   "2481",
+   "2482",
+   "2483",
+   "2484",
+   "2485",
+   "2486",
+   "2487",
+   "2488",
+   "2489",
+   "2490",
+   "2536",
+   "2537",
+   "2539",
+   "2545",
+   "2546",
+   "2548",
+   "2549",
+   "2550",
+   "2551",
+   "2577",
+   "2579",
+   "2580",
+   "2581",
+   "2582",
+   "2583",
+   "2584",
+   "2585",
+   "2586",
+   "2587",
+   "2588",
+   "2590",
+   "2594",
+   "2611",
+   "2618",
+   "2619",
+   "2620",
+   "2621",
+   "2622",
+   "2623",
+   "2624",
+   "2625",
+   "2626",
+   "2627",
+   "2628",
+   "2629",
+   "2630",
+   "2631",
+   "2632",
+   "2633",
+   "2640",
+   "2641",
+   "2642",
+   "2643",
+   "2644",
+   "2645",
+   "2646",
+   "2647",
+   "2648",
+   "2649",
+   "2650",
+   "2651",
+   "2652",
+   "2653",
+   "2655",
+   "2656",
+   "2658",
+   "2659",
+   "2660",
+   "2661",
+   "2663",
+   "2665",
+   "2666",
+   "2668",
+   "2669",
+   "2671",
+   "2672",
+   "2675",
+   "2678",
+   "2680",
+   "2681",
+   "2700",
+   "2701",
+   "2702",
+   "2703",
+   "2705",
+   "2706",
+   "2707",
+   "2710",
+   "2711",
+   "2712",
+   "2713",
+   "2714",
+   "2715",
+   "2716",
+   "2717",
+   "2720",
+   "2721",
+   "2722",
+   "2725",
+   "2726",
+   "2727",
+   "2729",
+   "2730",
+   "2731",
+   "2732",
+   "2733",
+   "2734",
+   "2735",
+   "2736",
+   "2737",
+   "2738",
+   "2739",
+   "2787",
+   "2790",
+   "2791",
+   "2792",
+   "2793",
+   "2794",
+   "2795",
+   "2797",
+   "2798",
+   "2799",
+   "2800",
+   "2803",
+   "2804",
+   "2805",
+   "2806",
+   "2807",
+   "2808",
+   "2809",
+   "2810",
+   "2817",
+   "2818",
+   "2820",
+   "2821",
+   "2822",
+   "2823",
+   "2824",
+   "2825",
+   "2826",
+   "2827",
+   "2828",
+   "2829",
+   "2830",
+   "2831",
+   "2832",
+   "2833",
+   "2834",
+   "2835",
+   "2836",
+   "2838",
+   "2839",
+   "2840",
+   "2842",
+   "2843",
+   "2844",
+   "2849",
+   "2850",
+   "2852",
+   "2864",
+   "2865",
+   "2866",
+   "2867",
+   "2868",
+   "2869",
+   "2870",
+   "2871",
+   "2873",
+   "2874",
+   "2875",
+   "2876",
+   "2877",
+   "2878",
+   "2879",
+   "2880",
+   "3644",
+   "3691",
+   "3707",
+   "4352",
+   "4357",
+   "4380",
+   "4382",
+   "4383",
+   "4384",
+   "4385",
+   "4387",
+   "4388",
+   "4390",
+   "4406",
+   "4422",
+   "4486",
+   "4487",
+   "4494",
+   "4496",
+   "4497",
+   "4498"
+  ]
+ },
+ "displayName": "Business Sync",
+ "lastUpdated": "2026-12-17T14:05:20.208Z",
+ "customerType": "BUSINESS",
+ "effectiveFrom": "2026-12-18T00:00:00.000Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "LATE_PAYMENT",
+    "amount": "12.00",
+    "description": "Late payment fee of $12 if a bill is not paid by its due date. Not charged to a customer who is in hardship or finding it hard to pay, on a payment plan, affected by family violence, receiving the Low Income Household Rebate or the Medical Energy Rebate, using an energy assistance voucher, or whose bill is with the Ombudsman. No GST applies."
+   }
+  ],
+  "terms": "Smart-meter time-of-use plan for a small business with an installed battery (13.5 kWh to under 56 kWh, with an inverter of 10 kW or more). GEE Energy runs the battery as part of Business Sync. 12-month agreement with no exit fee. Not available where life support equipment is used. Our prices can change only once a year, on a single date in July, and we give at least 5 business days' written notice. The prices on this plan will not increase before 1 July 2027. Full terms: www.gee.com.au.",
+  "isFixed": false,
+  "termType": "1_YEAR",
+  "timeZone": "LOCAL",
+  "variation": "Our prices can change only once a year, on a single date in July, and we give at least 5 business days' written notice. The prices on this plan will not increase before 1 July 2027.",
+  "incentives": [
+   {
+    "category": "OTHER",
+    "description": "$1.00/kWh on top for power your battery sends out in a price spike, up to 500 kWh a year. A price spike is a short time when the wholesale price is above $1.00/kWh.",
+    "displayName": "Price spike payment"
+   }
+  ],
+  "meterTypes": [
+   "Type 4"
+  ],
+  "eligibility": [
+   {
+    "type": "EXISTING_BATTERY",
+    "description": "A battery of 13.5 kWh to under 56 kWh with an inverter of 10 kW or more, already installed, with a steady internet connection and a smart meter. Not available where life support equipment is used."
+   }
+  ],
+  "pricingModel": "TIME_OF_USE",
+  "tariffPeriod": [
+   {
+    "endDate": "12-31",
+    "startDate": "01-01",
+    "displayName": "Time of Use Tariff Period",
+    "rateBlockUType": "timeOfUseRates",
+    "timeOfUseRates": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.36272727",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "09:59",
+        "startTime": "07:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "21:59",
+        "startTime": "15:00"
+       }
+      ],
+      "description": "Peak",
+      "displayName": "Peak"
+     },
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.20818182",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1Y",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "06:59",
+        "startTime": "00:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "14:59",
+        "startTime": "10:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "23:59",
+        "startTime": "22:00"
+       }
+      ],
+      "description": "Off-Peak",
+      "displayName": "Off-Peak"
+     }
+    ],
+    "dailySupplyCharge": "3.45363636",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P1M"
+  ],
+  "paymentOption": [
+   "DIRECT_DEBIT",
+   "CREDIT_CARD"
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "First 16 kWh exported between 5pm and 8pm daily at 19.9 cents/kWh. The rate includes GST.",
+    "displayName": "Evening payment, first 16 kWh",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "volume": 16,
+        "unitPrice": "0.199",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "displayName": "Evening payment, first 16 kWh",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "19:59",
+        "startTime": "17:00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "Next 32 kWh exported between 5pm and 8pm daily at 15.9 cents/kWh. The rate includes GST.",
+    "displayName": "Evening payment, next 32 kWh",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "volume": 32,
+        "unitPrice": "0.159",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "displayName": "Evening payment, next 32 kWh",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "19:59",
+        "startTime": "17:00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "No payment for exports above 48 kWh between 5pm and 8pm daily.",
+    "displayName": "Above 48 kWh in the evening",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.00",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "displayName": "Above 48 kWh in the evening",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "19:59",
+        "startTime": "17:00"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "No feed-in payment outside 5pm to 8pm.",
+    "displayName": "Outside evening export",
+    "tariffUType": "timeVaryingTariffs",
+    "timeVaryingTariffs": [
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.00",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "displayName": "Outside evening export",
+      "timeVariations": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "16:59",
+        "startTime": "00:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "23:59",
+        "startTime": "20:00"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "onExpiryDescription": "After 12 months the plan carries on with no fixed term, and you can leave at any time with 10 business days' notice.",
+  "additionalFeeInformation": "GEE Energy charges no other fees of its own: no fee to join, to leave or to pay by card. Network charges for work at your address, such as a disconnection, a reconnection or a special meter read, are passed on at cost. Please call 1300 70 70 42."
+ }
+}

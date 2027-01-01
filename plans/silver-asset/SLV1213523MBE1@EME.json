@@ -1,0 +1,288 @@
+{
+ "type": "MARKET",
+ "brand": "silver-asset",
+ "planId": "SLV1213523MBE1@EME",
+ "fuelType": "ELECTRICITY",
+ "brandName": "Ezi Power",
+ "geography": {
+  "distributors": [
+   "Endeavour"
+  ],
+  "includedPostcodes": [
+   "2113",
+   "2114",
+   "2115",
+   "2116",
+   "2117",
+   "2118",
+   "2119",
+   "2120",
+   "2121",
+   "2122",
+   "2125",
+   "2126",
+   "2142",
+   "2145",
+   "2146",
+   "2147",
+   "2148",
+   "2150",
+   "2151",
+   "2152",
+   "2153",
+   "2154",
+   "2155",
+   "2156",
+   "2157",
+   "2158",
+   "2159",
+   "2160",
+   "2161",
+   "2162",
+   "2163",
+   "2164",
+   "2165",
+   "2166",
+   "2167",
+   "2168",
+   "2170",
+   "2171",
+   "2172",
+   "2173",
+   "2174",
+   "2175",
+   "2176",
+   "2177",
+   "2178",
+   "2179",
+   "2198",
+   "2200",
+   "2213",
+   "2214",
+   "2233",
+   "2250",
+   "2257",
+   "2283",
+   "2304",
+   "2323",
+   "2325",
+   "2328",
+   "2329",
+   "2330",
+   "2500",
+   "2502",
+   "2505",
+   "2506",
+   "2508",
+   "2515",
+   "2516",
+   "2517",
+   "2518",
+   "2519",
+   "2525",
+   "2526",
+   "2527",
+   "2528",
+   "2529",
+   "2530",
+   "2533",
+   "2534",
+   "2535",
+   "2536",
+   "2538",
+   "2539",
+   "2540",
+   "2541",
+   "2555",
+   "2556",
+   "2557",
+   "2558",
+   "2559",
+   "2560",
+   "2563",
+   "2564",
+   "2565",
+   "2566",
+   "2567",
+   "2568",
+   "2569",
+   "2570",
+   "2571",
+   "2572",
+   "2573",
+   "2574",
+   "2575",
+   "2576",
+   "2577",
+   "2578",
+   "2579",
+   "2580",
+   "2622",
+   "2745",
+   "2747",
+   "2748",
+   "2749",
+   "2750",
+   "2751",
+   "2752",
+   "2753",
+   "2754",
+   "2756",
+   "2757",
+   "2758",
+   "2759",
+   "2760",
+   "2761",
+   "2762",
+   "2763",
+   "2765",
+   "2766",
+   "2767",
+   "2768",
+   "2769",
+   "2770",
+   "2773",
+   "2774",
+   "2775",
+   "2776",
+   "2777",
+   "2778",
+   "2779",
+   "2780",
+   "2782",
+   "2783",
+   "2784",
+   "2785",
+   "2786",
+   "2787",
+   "2790",
+   "2795",
+   "2800",
+   "2845",
+   "2846",
+   "2847",
+   "2848",
+   "2849",
+   "2850"
+  ]
+ },
+ "displayName": "Ezi Market Business: Wholesale (estimate only)",
+ "effectiveTo": "2028-06-30T00:00:00.000Z",
+ "lastUpdated": "2026-10-22T08:16:14.805Z",
+ "customerType": "BUSINESS",
+ "effectiveFrom": "2026-10-22T00:00:00.000Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "DISCONNECTION",
+    "amount": "42.00",
+    "description": "Disconnection fee (inc. GST), applies for move-out or disconnection requests"
+   },
+   {
+    "term": "FIXED",
+    "type": "CONNECTION",
+    "amount": "42.00",
+    "description": "Connection fee (inc. GST), only applies for move-in requests"
+   },
+   {
+    "term": "FIXED",
+    "type": "CHEQUE_DISHONOUR",
+    "amount": "15.00",
+    "description": "Cheque dishonour payment fee (inc. GST)"
+   },
+   {
+    "term": "FIXED",
+    "type": "DD_DISHONOUR",
+    "amount": "15.00",
+    "description": "Direct debit dishonour payment fee (inc. GST)"
+   },
+   {
+    "term": "FIXED",
+    "type": "PAPER_BILL",
+    "amount": "1.80",
+    "description": "$1.80 (inc. GST) paper bill fee may apply for each paper bill."
+   },
+   {
+    "term": "ANNUAL",
+    "type": "MEMBERSHIP",
+    "amount": "264.00",
+    "description": "Ezi Market membership fee of $264.00 per year including GST. This fee is included in the estimated annual cost."
+   }
+  ],
+  "terms": "ESTIMATE ONLY: actual electricity usage is settled using wholesale spot prices for each applicable trading interval, plus network charges and applicable plan costs. The displayed rates use a representative network tariff and usage profile and are not guaranteed. Terms are at https://www.ezipower.com.au/ezi-power/help-center/.",
+  "isFixed": false,
+  "variation": "ESTIMATE ONLY: the displayed supply, usage and solar feed-in rates are 12-month estimates and are not fixed prices. Actual wholesale spot prices and network charges vary. Ezi Power will notify customers of changes where required by applicable law.",
+  "meterTypes": [
+   "Type 4",
+   "Type 4a"
+  ],
+  "eligibility": [
+   {
+    "type": "EXISTING_SMART_METER",
+    "description": "A compatible smart meter is required."
+   },
+   {
+    "type": "EXISTING_SOLAR",
+    "description": "A solar system of at least 6 kW is required."
+   },
+   {
+    "type": "EXISTING_BATTERY",
+    "description": "A battery of at least 10 kWh is required."
+   }
+  ],
+  "pricingModel": "SINGLE_RATE",
+  "tariffPeriod": [
+   {
+    "endDate": "06-30",
+    "startDate": "07-01",
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.2205"
+      }
+     ],
+     "period": "P1Y",
+     "displayName": "Single Rate Block"
+    },
+    "displayName": "Single Rate Tariff Period",
+    "rateBlockUType": "singleRate",
+    "dailySupplyCharge": "1.4388",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P1M",
+   "P3M"
+  ],
+  "paymentOption": [
+   "PAPER_BILL",
+   "DIRECT_DEBIT",
+   "CREDIT_CARD",
+   "BPAY"
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "OTHER",
+    "endDate": "2028-06-30",
+    "payerType": "RETAILER",
+    "startDate": "2026-07-01",
+    "description": "ESTIMATE ONLY: estimated 12-month average wholesale solar feed-in tariff in cents per kWh excluding GST. Actual export prices vary with spot market and network export charges or rewards and may be lower, zero or negative where the contract permits.",
+    "displayName": "Estimated wholesale solar feed-in tariff",
+    "tariffUType": "singleTariff",
+    "singleTariff": {
+     "rates": [
+      {
+       "unitPrice": "0.1275",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1Y"
+    }
+   }
+  ],
+  "onExpiryDescription": "The market contract continues on an ongoing basis until ended under the contract. Ezi Power will notify the customer of replacement plan or contract changes.",
+  "additionalFeeInformation": "The $264.00 annual membership fee includes GST and is included in the estimate. Other disclosed fees may apply. No credit card payment surcharge applies."
+ }
+}

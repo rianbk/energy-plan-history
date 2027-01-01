@@ -1,0 +1,230 @@
+{
+ "type": "MARKET",
+ "brand": "sumo-gas",
+ "planId": "SUM815726MS@VEC",
+ "fuelType": "GAS",
+ "brandName": "Sumo",
+ "geography": {
+  "distributors": [
+   "Australian Gas Networks"
+  ],
+  "includedPostcodes": [
+   "3000",
+   "3002",
+   "3003",
+   "3005",
+   "3008",
+   "3050",
+   "3051",
+   "3052",
+   "3053",
+   "3054",
+   "3055",
+   "3056",
+   "3057",
+   "3065",
+   "3066",
+   "3067",
+   "3068",
+   "3070",
+   "3071",
+   "3072",
+   "3073",
+   "3074",
+   "3075",
+   "3076",
+   "3078",
+   "3079",
+   "3081",
+   "3082",
+   "3083",
+   "3084",
+   "3085",
+   "3087",
+   "3088",
+   "3089",
+   "3090",
+   "3091",
+   "3093",
+   "3094",
+   "3095",
+   "3096",
+   "3097",
+   "3099",
+   "3113",
+   "3121",
+   "3139",
+   "3175",
+   "3198",
+   "3199",
+   "3200",
+   "3201",
+   "3750",
+   "3751",
+   "3752",
+   "3754",
+   "3755",
+   "3757",
+   "3759",
+   "3760",
+   "3761",
+   "3770",
+   "3777",
+   "3803",
+   "3804",
+   "3805",
+   "3806",
+   "3807",
+   "3808",
+   "3809",
+   "3810",
+   "3812",
+   "3813",
+   "3814",
+   "3815",
+   "3816",
+   "3818",
+   "3820",
+   "3821",
+   "3822",
+   "3823",
+   "3824",
+   "3825",
+   "3840",
+   "3842",
+   "3844",
+   "3847",
+   "3850",
+   "3851",
+   "3852",
+   "3860",
+   "3910",
+   "3911",
+   "3912",
+   "3913",
+   "3915",
+   "3916",
+   "3918",
+   "3919",
+   "3920",
+   "3921",
+   "3926",
+   "3927",
+   "3928",
+   "3929",
+   "3930",
+   "3931",
+   "3933",
+   "3934",
+   "3936",
+   "3937",
+   "3938",
+   "3939",
+   "3940",
+   "3941",
+   "3942",
+   "3943",
+   "3944",
+   "3975",
+   "3976",
+   "3977",
+   "3978",
+   "3980",
+   "3981",
+   "3984",
+   "3987"
+  ]
+ },
+ "displayName": "Sumo Forge Business Gas",
+ "gasContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "CONNECTION",
+    "amount": "12.54",
+    "description": "Connection fee\nWe may pass through any fee imposed by your distributor in relation to services performed at your supply address."
+   }
+  ],
+  "terms": "Please refer to our website for full terms and conditions: https://www.sumo.com.au/help-and-support/terms-and-conditions/sumo-terms-and-conditions",
+  "isFixed": false,
+  "variation": "Prices, fees and charges are subject to change. For increases, notice will be at least 5 business days prior, for decreases, the notice will be issued as soon as practicable and no later than your next invoice.",
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "information": "Available to new customers setting up a Sumo small business account who meet our credit requirements (a satisfactory credit check)."
+   }
+  ],
+  "pricingModel": "SINGLE_RATE",
+  "tariffPeriod": [
+   {
+    "endDate": "09-30",
+    "startDate": "06-01",
+    "singleRate": {
+     "rates": [
+      {
+       "volume": 50,
+       "unitPrice": "0.0304"
+      },
+      {
+       "volume": 500,
+       "unitPrice": "0.0254"
+      },
+      {
+       "volume": 770,
+       "unitPrice": "0.0248"
+      },
+      {
+       "unitPrice": "0.0223"
+      }
+     ],
+     "period": "P1D",
+     "displayName": "Winter peak"
+    },
+    "displayName": "Winter peak",
+    "rateBlockUType": "singleRate",
+    "dailySupplyCharge": "0.8636",
+    "dailySupplyChargeType": "SINGLE"
+   },
+   {
+    "endDate": "05-31",
+    "startDate": "10-01",
+    "singleRate": {
+     "rates": [
+      {
+       "volume": 50,
+       "unitPrice": "0.0304"
+      },
+      {
+       "volume": 500,
+       "unitPrice": "0.0254"
+      },
+      {
+       "volume": 770,
+       "unitPrice": "0.0248"
+      },
+      {
+       "unitPrice": "0.0223"
+      }
+     ],
+     "period": "P1D",
+     "displayName": "Summer peak"
+    },
+    "displayName": "Summer peak",
+    "rateBlockUType": "singleRate",
+    "dailySupplyCharge": "0.8636",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P3M"
+  ],
+  "paymentOption": [
+   "PAPER_BILL"
+  ],
+  "coolingOffDays": 10,
+  "onExpiryDescription": "Your contract is ongoing until it is ended by you or us."
+ },
+ "lastUpdated": "2026-11-24T01:38:29Z",
+ "customerType": "BUSINESS",
+ "effectiveFrom": "2026-10-20T13:00:00Z"
+}

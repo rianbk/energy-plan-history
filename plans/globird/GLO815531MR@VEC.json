@@ -1,0 +1,216 @@
+{
+ "type": "MARKET",
+ "brand": "globird",
+ "planId": "GLO815531MR@VEC",
+ "fuelType": "ELECTRICITY",
+ "brandName": "GloBird Energy",
+ "geography": {
+  "distributors": [
+   "United Energy"
+  ],
+  "includedPostcodes": [
+   "3104",
+   "3105",
+   "3106",
+   "3107",
+   "3108",
+   "3109",
+   "3111",
+   "3114",
+   "3122",
+   "3123",
+   "3124",
+   "3125",
+   "3127",
+   "3128",
+   "3129",
+   "3130",
+   "3131",
+   "3132",
+   "3133",
+   "3144",
+   "3145",
+   "3146",
+   "3147",
+   "3148",
+   "3149",
+   "3150",
+   "3151",
+   "3152",
+   "3161",
+   "3162",
+   "3163",
+   "3165",
+   "3166",
+   "3167",
+   "3168",
+   "3169",
+   "3170",
+   "3171",
+   "3172",
+   "3173",
+   "3174",
+   "3175",
+   "3177",
+   "3178",
+   "3179",
+   "3182",
+   "3183",
+   "3184",
+   "3185",
+   "3186",
+   "3187",
+   "3188",
+   "3189",
+   "3190",
+   "3191",
+   "3192",
+   "3193",
+   "3194",
+   "3195",
+   "3196",
+   "3197",
+   "3198",
+   "3199",
+   "3200",
+   "3201",
+   "3202",
+   "3204",
+   "3800",
+   "3802",
+   "3803",
+   "3910",
+   "3911",
+   "3912",
+   "3913",
+   "3915",
+   "3916",
+   "3918",
+   "3919",
+   "3920",
+   "3926",
+   "3927",
+   "3928",
+   "3929",
+   "3930",
+   "3931",
+   "3933",
+   "3934",
+   "3936",
+   "3937",
+   "3938",
+   "3939",
+   "3940",
+   "3941",
+   "3942",
+   "3943",
+   "3944",
+   "3975",
+   "3976",
+   "3977"
+  ]
+ },
+ "displayName": "GloBird WHOLESAVE Residential (Flat Rate With Controlled Load) - United Energy",
+ "effectiveTo": "2027-11-18T13:00:00Z",
+ "lastUpdated": "2026-11-22T22:15:37Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-11-19T13:00:00Z",
+ "electricityContract": {
+  "fees": [
+   {
+    "term": "FIXED",
+    "type": "CONNECTION",
+    "amount": "15.00",
+    "description": "Smart meter remote re-connection during business hours with sufficient prior notice. Fees may vary depending on the type of meter, location and other factors."
+   },
+   {
+    "term": "FIXED",
+    "type": "DISCONNECTION",
+    "amount": "15.00",
+    "description": "Smart meter remote disconnection. Fees may vary depending on the type of meter, meter location and other factors."
+   },
+   {
+    "rate": "0",
+    "term": "PERCENT_OF_BILL",
+    "type": "OTHER",
+    "description": "0 Credit Card Payment Processing Fee"
+   },
+   {
+    "term": "FIXED",
+    "type": "MEMBERSHIP",
+    "amount": "264.00",
+    "description": "Membership fee of $0.7213 per day equivalent to $22 per month to access wholesale price.\nAdditional fees may apply. See www.globirdenergy.com.au/legal/fees/"
+   }
+  ],
+  "terms": "Daily Supply Charge is in addition to Membership Fee. Usage rates include fixed charges and variable ones linked to 5-min wholesale prices (Network Losses apply). Fixed charge rates: Single Rate 12.43c/kWh, Controlled Load 2.75c/kWh. For supplementary information visit www.globirdenergy.com.au/energy-saver/wholesave",
+  "isFixed": false,
+  "timeZone": "LOCAL",
+  "variation": "This is wholesale-linked plan, prices change every 5 minutes. Quoted annual cost is an estimate only. Usage rate uses the latest year's wholesale spot price, a representative usage of 6000 kWh, plus any fixed usage rate.",
+  "eligibility": [
+   {
+    "type": "OTHER",
+    "information": "Restricted plan. Residential customers only. Must be a Sophisticated Investor or non-pensioner. No concession card or Centrelink. Income over $80k. Not on payment plan or payment assistance. Smart meter (no sub-meter), digital comms, direct debit, no life support equipment. See full T&Cs."
+   }
+  ],
+  "pricingModel": "SINGLE_RATE_CONT_LOAD",
+  "tariffPeriod": [
+   {
+    "endDate": "12-31",
+    "startDate": "01-01",
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.166476"
+      }
+     ],
+     "description": "Anytime. Includes estimated wholesale component.",
+     "displayName": "Single Rate"
+    },
+    "displayName": "All year",
+    "rateBlockUType": "singleRate",
+    "dailySupplyCharge": "0.45",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P1M"
+  ],
+  "paymentOption": [
+   "DIRECT_DEBIT",
+   "OTHER"
+  ],
+  "controlledLoad": [
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.076834"
+      }
+     ],
+     "description": "Time switch controlled hot water services, space heaters and other dedicated loads",
+     "displayName": "Controlled Load"
+    },
+    "displayName": "Controlled Load",
+    "rateBlockUType": "singleRate"
+   }
+  ],
+  "coolingOffDays": 10,
+  "solarFeedInTariff": [
+   {
+    "scheme": "CURRENT",
+    "payerType": "RETAILER",
+    "description": "0c/kWh fixed component",
+    "displayName": "Current FIT policy",
+    "tariffUType": "singleTariff",
+    "singleTariff": {
+     "rates": [
+      {
+       "unitPrice": "0.00"
+      }
+     ]
+    }
+   }
+  ],
+  "onExpiryDescription": "No contract term, no exit fees. You can switch to another provider without penalty. We will always notify you before we change your rates."
+ }
+}

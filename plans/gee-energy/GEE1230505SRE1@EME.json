@@ -1,0 +1,397 @@
+{
+ "type": "STANDING",
+ "brand": "gee-energy",
+ "planId": "GEE1230505SRE1@EME",
+ "fuelType": "ELECTRICITY",
+ "brandName": "GEE Energy ",
+ "geography": {
+  "distributors": [
+   "Endeavour"
+  ],
+  "includedPostcodes": [
+   "2113",
+   "2114",
+   "2115",
+   "2116",
+   "2117",
+   "2118",
+   "2119",
+   "2120",
+   "2121",
+   "2122",
+   "2125",
+   "2126",
+   "2142",
+   "2145",
+   "2146",
+   "2147",
+   "2148",
+   "2150",
+   "2151",
+   "2152",
+   "2153",
+   "2154",
+   "2155",
+   "2156",
+   "2157",
+   "2158",
+   "2159",
+   "2160",
+   "2161",
+   "2162",
+   "2163",
+   "2164",
+   "2165",
+   "2166",
+   "2167",
+   "2168",
+   "2170",
+   "2171",
+   "2172",
+   "2173",
+   "2174",
+   "2175",
+   "2176",
+   "2177",
+   "2178",
+   "2179",
+   "2198",
+   "2200",
+   "2213",
+   "2214",
+   "2233",
+   "2250",
+   "2257",
+   "2283",
+   "2304",
+   "2323",
+   "2325",
+   "2328",
+   "2329",
+   "2330",
+   "2500",
+   "2502",
+   "2505",
+   "2506",
+   "2508",
+   "2515",
+   "2516",
+   "2517",
+   "2518",
+   "2519",
+   "2525",
+   "2526",
+   "2527",
+   "2528",
+   "2529",
+   "2530",
+   "2533",
+   "2534",
+   "2535",
+   "2536",
+   "2538",
+   "2539",
+   "2540",
+   "2541",
+   "2555",
+   "2556",
+   "2557",
+   "2558",
+   "2559",
+   "2560",
+   "2563",
+   "2564",
+   "2565",
+   "2566",
+   "2567",
+   "2568",
+   "2569",
+   "2570",
+   "2571",
+   "2572",
+   "2573",
+   "2574",
+   "2575",
+   "2576",
+   "2577",
+   "2578",
+   "2579",
+   "2580",
+   "2622",
+   "2745",
+   "2747",
+   "2748",
+   "2749",
+   "2750",
+   "2751",
+   "2752",
+   "2753",
+   "2754",
+   "2756",
+   "2757",
+   "2758",
+   "2759",
+   "2760",
+   "2761",
+   "2762",
+   "2763",
+   "2765",
+   "2766",
+   "2767",
+   "2768",
+   "2769",
+   "2770",
+   "2773",
+   "2774",
+   "2775",
+   "2776",
+   "2777",
+   "2778",
+   "2779",
+   "2780",
+   "2782",
+   "2783",
+   "2784",
+   "2785",
+   "2786",
+   "2787",
+   "2790",
+   "2795",
+   "2800",
+   "2845",
+   "2846",
+   "2847",
+   "2848",
+   "2849",
+   "2850"
+  ]
+ },
+ "displayName": "GEE Standing Offer Solar Sharer",
+ "lastUpdated": "2026-12-21T14:05:36.216Z",
+ "customerType": "RESIDENTIAL",
+ "effectiveFrom": "2026-12-22T00:00:00.000Z",
+ "electricityContract": {
+  "terms": "Solar Sharer standing offer. Free power daily from 11am to 2pm for the first 24 kWh used in those hours. Peak and off-peak rates apply at other times. Usage above 24 kWh in the free hours is charged. Best suited to homes that shift usage into the free hours; otherwise it may cost more than another plan. Supplied under our standard retail contract. No fixed term or exit fee. Prices are set at or under the regulator’s caps for 2026-27.",
+  "isFixed": false,
+  "timeZone": "LOCAL",
+  "variation": "Standing offer prices can change no more than once every 6 months. We publish any change on our website at least 10 business days before it applies, and we tell you with your next bill.",
+  "meterTypes": [
+   "Type 4"
+  ],
+  "pricingModel": "TIME_OF_USE_CONT_LOAD",
+  "tariffPeriod": [
+   {
+    "endDate": "12-31",
+    "startDate": "01-01",
+    "displayName": "Time of Use Tariff Period",
+    "rateBlockUType": "timeOfUseRates",
+    "timeOfUseRates": [
+     {
+      "type": "PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.44272727",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI"
+        ],
+        "endTime": "19:59",
+        "startTime": "16:00"
+       }
+      ],
+      "description": "Peak",
+      "displayName": "Peak"
+     },
+     {
+      "type": "OFF_PEAK",
+      "rates": [
+       {
+        "unitPrice": "0.34090909",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "09:59",
+        "startTime": "00:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI"
+        ],
+        "endTime": "15:59",
+        "startTime": "14:00"
+       },
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI"
+        ],
+        "endTime": "23:59",
+        "startTime": "20:00"
+       },
+       {
+        "days": [
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "23:59",
+        "startTime": "14:00"
+       }
+      ],
+      "description": "Off-Peak",
+      "displayName": "Off-Peak"
+     },
+     {
+      "type": "SHOULDER1",
+      "rates": [
+       {
+        "volume": 24,
+        "unitPrice": "0.00",
+        "measureUnit": "KWH"
+       },
+       {
+        "unitPrice": "0.12818182",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "13:59",
+        "startTime": "11:00"
+       }
+      ],
+      "description": "First 24 kWh used from 11am to 2pm each day is free. Usage above 24 kWh in those hours is charged at the solar soak rate.",
+      "displayName": "Midday free power"
+     },
+     {
+      "type": "SHOULDER2",
+      "rates": [
+       {
+        "unitPrice": "0.12818182",
+        "measureUnit": "KWH"
+       }
+      ],
+      "period": "P1D",
+      "timeOfUse": [
+       {
+        "days": [
+         "MON",
+         "TUE",
+         "WED",
+         "THU",
+         "FRI",
+         "SAT",
+         "SUN"
+        ],
+        "endTime": "10:59",
+        "startTime": "10:00"
+       }
+      ],
+      "description": "Solar soak rate from 10am to 11am every day.",
+      "displayName": "Solar soak"
+     }
+    ],
+    "dailySupplyCharge": "1.68272727",
+    "dailySupplyChargeType": "SINGLE"
+   }
+  ],
+  "billFrequency": [
+   "P1M"
+  ],
+  "paymentOption": [
+   "DIRECT_DEBIT",
+   "CREDIT_CARD"
+  ],
+  "controlledLoad": [
+   {
+    "singleRate": {
+     "rates": [
+      {
+       "unitPrice": "0.18727273",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1Y",
+     "description": "20.6 cents/kWh including GST for eligible separately metered hot water.",
+     "displayName": "Hot water circuit",
+     "dailySupplyCharge": "0.00"
+    },
+    "displayName": "Controlled load",
+    "rateBlockUType": "singleRate"
+   }
+  ],
+  "solarFeedInTariff": [
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "2.9 cents/kWh on the first 8 kWh exported per day at any time; no payment above that limit. The rate includes GST.",
+    "displayName": "Daily solar feed-in",
+    "tariffUType": "singleTariff",
+    "singleTariff": {
+     "rates": [
+      {
+       "volume": 8,
+       "unitPrice": "0.029",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1D"
+    }
+   },
+   {
+    "scheme": "OTHER",
+    "payerType": "RETAILER",
+    "description": "No payment above the daily limit.",
+    "displayName": "Above the daily limit",
+    "tariffUType": "singleTariff",
+    "singleTariff": {
+     "rates": [
+      {
+       "unitPrice": "0.00",
+       "measureUnit": "KWH"
+      }
+     ],
+     "period": "P1D"
+    }
+   }
+  ],
+  "additionalFeeInformation": "GEE Energy charges no fees of its own on a standing offer. Network charges for work at your address, such as a special meter reading, are passed on at cost with nothing added."
+ }
+}
