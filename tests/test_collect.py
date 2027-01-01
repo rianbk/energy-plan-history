@@ -1,12 +1,44 @@
+import email.message
+import io
 import json
 import sys
+import urllib.error
+import urllib.request
 from datetime import UTC, datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parents[1]))
+import pytest
+
 import collect
 
 NOW = datetime(2027, 1, 1, tzinfo=UTC)
+
+
+@pytest.fixture(autouse=True)
+def offline(monkeypatch):
+    monkeypatch.setattr(collect, "newer_versions", lambda *_: [])
+    monkeypatch.setattr(collect.time, "sleep", lambda _: None)
+    monkeypatch.setattr(collect, "stop", collect.threading.Event())
+
+
+def answer(monkeypatch, *replies):
+    """Replace the network. Each reply is an error code or (body, version)."""
+    queue, asked = list(replies), []
+
+    def urlopen(request, timeout):
+        asked.append(request.full_url)
+        reply = queue.pop(0) if len(queue) > 1 else queue[0]
+        headers = email.message.Message()
+        if isinstance(reply, int):
+            raise urllib.error.HTTPError(request.full_url, reply, "no", headers, io.BytesIO())
+        response = io.BytesIO(reply[0])
+        headers["x-v"] = reply[1]
+        response.headers = headers
+        return response
+
+    monkeypatch.setattr(urllib.request, "urlopen", urlopen)
+    return asked
 
 
 def serve(monkeypatch, plans, broken=()):
@@ -37,9 +69,7 @@ def saved(root):
 
 
 def test_adds_changes_and_removes(tmp_path, monkeypatch):
-    monkeypatch.setattr(
-        collect.zlib, "crc32", lambda _: NOW.toordinal() + 1
-    )  # no recheck today
+    monkeypatch.setattr(collect.zlib, "crc32", lambda _: NOW.toordinal() + 1)  # no recheck today
     serve(monkeypatch, {"A@EME": ("1", 10), "B@EME": ("1", 20)})
     assert collect.collect(tmp_path, ["r"], NOW)["added"] == 2
     asked = serve(monkeypatch, {"A@EME": ("2", 11), "C@EME": ("1", 30)})
@@ -67,3 +97,67 @@ def test_failed_or_empty_list_never_deletes(tmp_path, monkeypatch):
     serve(monkeypatch, {})
     assert collect.collect(tmp_path, ["r"], NOW)["failed"]
     assert saved(tmp_path) == {"A@EME": 10}
+
+
+def test_numbers_and_text_are_kept_as_published():
+    text = '{"a": 1.10, "b": 1e-7, "c": 10, "d": "0.50", "e": "25\u00a2", "f": null, "g": true}'
+    shown = collect.render(collect.parse(text))
+    assert [line.strip(" ,") for line in shown.splitlines()[1:-1]] == text[1:-1].split(", ")
+
+
+def test_refusal_retries_then_stops_everything(monkeypatch):
+    asked = answer(monkeypatch, 429)
+    with pytest.raises(collect.Refused):
+        collect.fetch("https://x", 3)
+    with pytest.raises(collect.Refused):
+        collect.fetch("https://y", 3)
+    assert asked == ["https://x"] * 4
+
+
+def test_brief_fault_recovers(monkeypatch):
+    answer(monkeypatch, 503, (b"cut off", "3"), (b'{"ok": 1}', "3"))
+    assert collect.fetch("https://x", 3) == {"ok": 1}
+
+
+def test_retired_version_stops_at_once(monkeypatch):
+    asked = answer(monkeypatch, 406)
+    with pytest.raises(collect.Refused, match="no longer supported"):
+        collect.fetch("https://x", 3)
+    assert len(asked) == 1
+
+
+def test_newer_version_is_reported(monkeypatch):
+    monkeypatch.undo()
+    answer(monkeypatch, (b"{}", "1"), (b"{}", "4"))
+    assert collect.newer_versions("r", "A@EME") == ["plan detail version is 4, we use 3"]
+
+
+def test_wrong_reply_never_replaces_a_plan(tmp_path, monkeypatch):
+    serve(monkeypatch, {"A@EME": ("1", 10)})
+    collect.collect(tmp_path, ["r"], NOW)
+    serve(monkeypatch, {"A@EME": ("2", 11)})
+    good = collect.fetch
+    for bad in ({"errors": []}, {"data": None}, {"data": {"planId": "B@EME"}}):
+        monkeypatch.setattr(collect, "fetch", lambda u, v, b=bad: good(u, v) if "?" in u else b)
+        assert collect.collect(tmp_path, ["r"], NOW)["failed"]
+        assert saved(tmp_path) == {"A@EME": 10}
+
+
+def test_format_changes_are_saved_and_reported_once(tmp_path, monkeypatch):
+    serve(monkeypatch, {"A@EME": ("1", 10)})
+    assert collect.collect(tmp_path, ["r"], NOW)["format_alerts"] == []
+    serve(monkeypatch, {"A@EME": ("2", {"cents": 10})})
+    assert collect.collect(tmp_path, ["r"], NOW)["format_alerts"] == [
+        "field type changed: plans.price, ['number'] to ['object']",
+        "new field: plans.price.cents",
+    ]
+    assert saved(tmp_path) == {"A@EME": {"cents": 10}}
+    assert collect.collect(tmp_path, ["r"], NOW)["format_alerts"] == []
+
+
+def test_new_retailer_in_the_register_is_added(tmp_path, monkeypatch):
+    (tmp_path / "retailers.txt").write_text("agl\n")
+    uri = "https://cdr.energymadeeasy.gov.au/newco"
+    monkeypatch.setattr(collect, "fetch", lambda *_: {"data": [{"publicBaseUri": uri}]})
+    assert collect.retailers(tmp_path) == ["agl", "newco"]
+    assert (tmp_path / "retailers.txt").read_text() == "agl\nnewco\n"

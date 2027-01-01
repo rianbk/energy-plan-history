@@ -4,6 +4,8 @@ A daily copy of every energy plan published through Australia's Consumer Data Ri
 changes can be followed over time. The official service only shows current plans.
 
 - `plans/<retailer>/<plan id>.json`: each plan as published, electricity and gas, home and business.
+- `lists/<retailer>.json`: the summary list each retailer publishes, in plan id order.
+- `fields.json`: every field seen and its type, so format changes show up.
 - `status.json`: when the last run happened, what changed and anything that could not be read.
 - `retailers.txt`: the retailers checked. New ones in the official register are added automatically.
 
@@ -20,6 +22,21 @@ GitHub Actions runs `collect.py` once a day. It reads every retailer's plan list
 plans that are new or have a new `lastUpdated`. It also downloads a different fourteenth of all
 plans each day, to catch changes that were not dated. If a retailer's list cannot be read, or is
 suddenly empty, its saved plans are kept.
+
+### What "as published" means
+
+Every field, value and number is kept as it was sent. Files are laid out with one field per line so
+changes are easy to read, and the reply's `links` and `meta` wrapper is left out.
+
+### When the format changes
+
+New fields are saved without any code change. The daily run fails, so GitHub sends an email, when:
+
+- a field appears, disappears or changes type
+- a newer version of the official format is available, or ours is retired
+- a plan or list cannot be read, or a reply is for the wrong plan
+
+What could be read is still saved, and a bad reply never replaces a good copy.
 
 ## Know before you use it
 
