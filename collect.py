@@ -22,6 +22,7 @@ from urllib.parse import quote
 HOST = "https://cdr.energymadeeasy.gov.au"
 REGISTER = "https://api.cdr.gov.au/cdr-register/v1/energy/data-holders/brands/summary"
 LIST_VERSION, DETAIL_VERSION = 1, 3
+PAGE_SIZES = (1000, 700, 900, 600)
 WORKERS = 5
 RECHECK_DAYS = 14
 BRISBANE = timezone(timedelta(hours=10))
@@ -106,19 +107,24 @@ def retailers(root: Path) -> list[str]:
 
 
 def plan_list(retailer: str) -> list[dict]:
-    """Every listed plan as published, in plan id order. Raises unless the whole list was read."""
+    """Every listed plan as published, in plan id order. Raises unless all were read.
+
+    Plans can move between pages while we read, so one shows twice and another not at all.
+    Reading again with other page sizes finds the missing ones.
+    """
+    url = f"{HOST}/{retailer}/cds-au/v1/energy/plans?type=ALL&fuelType=ALL"
     plans: dict[str, dict] = {}
-    page = 1
-    while True:
-        url = f"{HOST}/{retailer}/cds-au/v1/energy/plans"
-        reply = fetch(f"{url}?type=ALL&fuelType=ALL&page-size=1000&page={page}", LIST_VERSION)
-        plans |= {p["planId"]: p for p in reply["data"]["plans"]}
-        if page >= reply["meta"]["totalPages"]:
-            break
-        page += 1
-    if len(plans) != reply["meta"]["totalRecords"]:
-        raise ValueError(f"read {len(plans)} of {reply['meta']['totalRecords']} plans")
-    return [plans[p] for p in sorted(plans)]
+    for size in PAGE_SIZES:
+        page = 1
+        while True:
+            reply = fetch(f"{url}&page-size={size}&page={page}", LIST_VERSION)
+            plans |= {p["planId"]: p for p in reply["data"]["plans"]}
+            if page >= reply["meta"]["totalPages"]:
+                break
+            page += 1
+        if len(plans) >= reply["meta"]["totalRecords"]:
+            return [plans[p] for p in sorted(plans)]
+    raise ValueError(f"read {len(plans)} of {reply['meta']['totalRecords']} plans")
 
 
 def file_for(root: Path, retailer: str, plan_id: str) -> Path:

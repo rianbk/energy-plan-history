@@ -199,3 +199,16 @@ def test_log_uses_the_brisbane_date(tmp_path):
     late = datetime(2027, 1, 31, 17, 23, tzinfo=UTC)
     collect.write_log(tmp_path, late, [("r", "A", [{"change": "added"}])])
     assert (tmp_path / "changes/2027-02.jsonl").exists()
+
+
+def test_plans_hidden_between_pages_are_found(monkeypatch):
+    def fetch(url, version):
+        ids = ["A", "B", "B"] if "page-size=1000" in url else ["A", "B", "C"]
+        plans = [{"planId": i} for i in ids]
+        return {"data": {"plans": plans}, "meta": {"totalPages": 1, "totalRecords": 3}}
+
+    monkeypatch.setattr(collect, "fetch", fetch)
+    assert [p["planId"] for p in collect.plan_list("r")] == ["A", "B", "C"]
+    monkeypatch.setattr(collect, "PAGE_SIZES", (1000,))
+    with pytest.raises(ValueError, match="2 of 3"):
+        collect.plan_list("r")
