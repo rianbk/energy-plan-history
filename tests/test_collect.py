@@ -71,7 +71,8 @@ def saved(root):
 def test_adds_changes_and_removes(tmp_path, monkeypatch):
     monkeypatch.setattr(collect.zlib, "crc32", lambda _: NOW.toordinal() + 1)  # no recheck today
     serve(monkeypatch, {"A@EME": ("1", 10), "B@EME": ("1", 20)})
-    assert collect.collect(tmp_path, ["r"], NOW)["added"] == 2
+    status = collect.collect(tmp_path, ["r"], NOW)
+    assert (status["first_copy"], status["added"]) == (2, 0)
     asked = serve(monkeypatch, {"A@EME": ("2", 11), "C@EME": ("1", 30)})
     status = collect.collect(tmp_path, ["r"], NOW)
     assert (status["added"], status["changed"], status["removed"]) == (1, 1, 1)

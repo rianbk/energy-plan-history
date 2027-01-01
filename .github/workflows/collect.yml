@@ -28,7 +28,7 @@ jobs:
           mkdir -p changes
           git add -A plans lists changes retailers.txt fields.json status.json
           git diff --cached --quiet && exit 0
-          git commit -q -m "Plans on $(TZ=Australia/Brisbane date +%F): $(jq -r '"\(.added) added, \(.changed) changed, \(.removed) removed"' status.json)"
+          git commit -q -m "Plans on $(TZ=Australia/Brisbane date +%F): $(jq -r '"\(.added) added, \(.changed) changed, \(.removed) removed" + (if .first_copy > 0 then ", first copy of \(.first_copy)" else "" end)' status.json)"
           git pull -q --rebase && git push
       - name: Report any failures
         if: steps.collect.outcome == 'failure'

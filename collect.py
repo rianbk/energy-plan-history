@@ -283,7 +283,7 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
     day = now.toordinal()
     failed: dict[str, str] = {}
     log: list[tuple[str, str, list[dict]]] = []
-    counts = dict.fromkeys(("listed", "added", "changed", "removed", "checked"), 0)
+    counts = dict.fromkeys(("listed", "first_copy", "added", "changed", "removed", "checked"), 0)
 
     def read(retailer: str) -> tuple[str, list[dict] | None]:
         try:
@@ -308,7 +308,7 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
         dump(path, data)
         if old is not None:
             log.append((retailer, plan_id, log_entries(parse(old), data)))
-        return "added" if old is None else "changed"
+        return "saved" if old is None else "changed"
 
     jobs = []
     with ThreadPoolExecutor(WORKERS) as pool:
@@ -320,7 +320,11 @@ def collect(root: Path, names: list[str], now: datetime) -> dict:
                 failed[retailer] = "list: empty, kept the saved plans"
                 continue
             counts["listed"] += len(plans)
-            log += newly_listed(root, retailer, plans)
+            fresh = newly_listed(root, retailer, plans)
+            for *_, entries in fresh:
+                counts["added"] += entries[0]["change"] == "added"
+                counts["first_copy"] += entries[0].get("plans", 0)
+            log += fresh
             dump(root / "lists" / f"{retailer}.json", plans)
             files = {
                 file_for(root, retailer, p["planId"]): (p["planId"], p["lastUpdated"])
